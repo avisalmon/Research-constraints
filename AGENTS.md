@@ -1,0 +1,2 @@
+# Research protocol
+Never invent references, quotations, DOIs or empirical findings. Verify primary sources and record evidence strength, context, limitations and counterevidence. Distinguish proposed concepts from established findings. Preserve prior work in Git history. Update STATUS.md after substantive changes. Use English for manuscript drafts; language choice is provisional. Do not claim systematic-review completeness without a reproducible search protocol.
