@@ -5,3 +5,11 @@
 - Manuscript: outline only.
 - Next: recover prior review, populate evidence matrix, compare adjacent frameworks.
 - Open decisions: target journal, authorship, geographic scope, review methodology.
+
+## 2026-12-12 / עדכון
+Three sources identified at publication/abstract level: Biesta, PDIA, Guskey. No full literature audit or established novelty. Hypothesis H01 and preliminary evaluation design developed. / שלושה מקורות זוהו ברמת הפרסום והתקציר; אין עדיין סקירה מלאה או הוכחת מקוריות. נוסחו השערה ומבחן ראשוני.
+learning/2026-12-12-he.md: 8e015c05dc15132378ed0f5b766c4cce2f970bbb
+learning/2026-12-12-en.md: 633a7a3bdaf5d734bcb357722bc25d64c6e4db2a
+research/2026-12-12-framework-bridge.md: 01324a829aae0781714f40a9cfa4395f64b42ab1
+Paper: conceptual increment; learning: bilingual lesson; presentation and book: directions only, not complete drafts. / מאמר: התקדמות רעיונית; למידה: שיעור דו-לשוני; מצגת וספר: כיווני פיתוח בלבד.
+Next: backward design, Clarke & Hollingsworth, recover prior review and Hazzan book. / בהמשך: השוואה למסגרות נוספות ושחזור סקירה וספר חזן.
