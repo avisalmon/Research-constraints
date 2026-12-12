@@ -13,3 +13,6 @@ learning/2026-12-12-en.md: 633a7a3bdaf5d734bcb357722bc25d64c6e4db2a
 research/2026-12-12-framework-bridge.md: 01324a829aae0781714f40a9cfa4395f64b42ab1
 Paper: conceptual increment; learning: bilingual lesson; presentation and book: directions only, not complete drafts. / מאמר: התקדמות רעיונית; למידה: שיעור דו-לשוני; מצגת וספר: כיווני פיתוח בלבד.
 Next: backward design, Clarke & Hollingsworth, recover prior review and Hazzan book. / בהמשך: השוואה למסגרות נוספות ושחזור סקירה וספר חזן.
+
+## 2026-12-12 evening / ערב
+R04–R06 verified at abstract/record level; OECD Teaching Compass is a substantial novelty challenge. H02 proposed, not tested. Paper: comparison note; learning: Dec 13 bilingual lesson; presentation: slide seed; book: chapter seed. Email not yet sent. / שלושה מקורות נבדקו ברמת תקציר; חפיפה מהותית ל-OECD; השערה H02 טרם נבדקה. שיעור דו-לשוני, גרעין שקף ופרק. טרם נשלח מייל.
