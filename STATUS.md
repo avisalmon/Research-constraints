@@ -19,3 +19,6 @@ R04–R06 verified at abstract/record level; OECD Teaching Compass is a substant
 
 ## H03 / 2026-12-12
 Selected OECD primary pages audited; operational four-gate hypothesis proposed. Paper: research note; presentation and book: bilingual H03 increments; learning: existing Dec 13 lesson remains current, mastery unassessed, email pending. Next: compare gates against improvement science and implementation frameworks; recover prior review. / נבדקו עמודים נבחרים במקור OECD; הוצעו ארבעה תנאי סף. מאמר: מזכר מחקר; מצגת וספר: תוספות דו-לשוניות; למידה: שיעור 13 בדצמבר עדיין עדכני, שליטה לא נבדקה, מייל ממתין. בהמשך: השוואה למדעי השיפור וההטמעה ושחזור סקירה קודמת.
+
+## Portal / אתר — 2026-12-12
+Redesigned bilingual landing page and generator with categorized links, quick access, full-text search and evidence matrix. Commits 39589821 and 34e7b6cf confirmed; live deployment and browser rendering not independently tested. / עיצוב מחדש של האתר והמחולל, ניווט לפי תוצרים, גישה מהירה, חיפוש ומטריצת ראיות. שני commits אושרו; הפריסה והתצוגה בדפדפן טרם נבדקו.
