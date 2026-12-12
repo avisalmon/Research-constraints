@@ -16,3 +16,6 @@ Next: backward design, Clarke & Hollingsworth, recover prior review and Hazzan b
 
 ## 2026-12-12 evening / ערב
 R04–R06 verified at abstract/record level; OECD Teaching Compass is a substantial novelty challenge. H02 proposed, not tested. Paper: comparison note; learning: Dec 13 bilingual lesson; presentation: slide seed; book: chapter seed. Email not yet sent. / שלושה מקורות נבדקו ברמת תקציר; חפיפה מהותית ל-OECD; השערה H02 טרם נבדקה. שיעור דו-לשוני, גרעין שקף ופרק. טרם נשלח מייל.
+
+## H03 / 2026-12-12
+Selected OECD primary pages audited; operational four-gate hypothesis proposed. Paper: research note; presentation and book: bilingual H03 increments; learning: existing Dec 13 lesson remains current, mastery unassessed, email pending. Next: compare gates against improvement science and implementation frameworks; recover prior review. / נבדקו עמודים נבחרים במקור OECD; הוצעו ארבעה תנאי סף. מאמר: מזכר מחקר; מצגת וספר: תוספות דו-לשוניות; למידה: שיעור 13 בדצמבר עדיין עדכני, שליטה לא נבדקה, מייל ממתין. בהמשך: השוואה למדעי השיפור וההטמעה ושחזור סקירה קודמת.
