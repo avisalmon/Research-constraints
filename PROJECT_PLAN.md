@@ -22,3 +22,6 @@ Audit OECD Teaching Compass full text against H02, then backward design and grad
 
 ## H03 / 2026-12-12
 Selected OECD primary pages audited; operational four-gate hypothesis proposed. Paper: research note; presentation and book: bilingual H03 increments; learning: existing Dec 13 lesson remains current, mastery unassessed, email pending. Next: compare gates against improvement science and implementation frameworks; recover prior review. / נבדקו עמודים נבחרים במקור OECD; הוצעו ארבעה תנאי סף. מאמר: מזכר מחקר; מצגת וספר: תוספות דו-לשוניות; למידה: שיעור 13 בדצמבר עדיין עדכני, שליטה לא נבדקה, מייל ממתין. בהמשך: השוואה למדעי השיפור וההטמעה ושחזור סקירה קודמת.
+
+## Superseding deliverables — 2026-12-13
+Four required bilingual outputs only: concise publication-ready blog, academic paper, book, and central website. Stop separate learning lessons and standalone presentation development; preserve existing work. Prioritize research and finished prose. Graduate profile remains the anchor; comparative chapter and AI Compass levels 1 and 2 are mandatory. / ארבעה תוצרים בלבד: בלוג תמציתי לפרסום, מאמר אקדמי, ספר ואתר מרכז. לבטל מסלול לימודי ומצגת עצמאית, לשמר חומר קיים. דמות הבוגר כעוגן, השוואה בינלאומית ורמות 1–2 במצפן.
