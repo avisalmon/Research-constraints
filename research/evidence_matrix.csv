@@ -1,1 +1,2 @@
 claim_id,claim,source,doi_or_url,study_design,context,evidence_strength,limitations,counterevidence,verification_status
+AI01,"Assisted task performance can diverge from independent learning",Bastani et al. 2025,https://doi.org/10.1073/pnas.2422633122,Classroom randomized field experiment,High school mathematics in Turkey,Strong local causal evidence,Single school and short-term outcomes,Guardrailed tutor mitigated harm but no significant independent exam gain,Primary article results and abstract checked 2026-12-13
