@@ -28,3 +28,9 @@ Maintain synchronized Hebrew and English substantive outputs. The graduate profi
 - Before changing a file that has a Doc, check whether the Doc has unsynced edits (Drive `modifiedTime` later than `synced_at` in `editing/gdocs.json`) and sync them first.
 - After substantive repo changes to a file, refresh its Doc so the two match. Prefer updating the same Doc in place, so the author's link stays the same. If a new Doc must be created, update `editing/gdocs.json` and tell the author.
 - Docs are generated with `pandoc FILE -f gfm -t docx [-M dir=rtl -M lang=he]` and uploaded to Drive as converted Google Docs. Never share them publicly.
+
+### Source links (citations)
+
+- `scripts/citations.py` turns every in-text citation into a link to its source: claim IDs such as `[A05; T03]` (URL/DOI from `research/evidence_matrix.csv`, `research/comparison-evidence.md` and the research notes) and author-year citations such as `(Guskey, 2002)` or `Bastani et al. (2025)` (matched to the reference lists of the paper, book chapters and blog; DOI/URL, else the entry's claim ID, else a Google Scholar search). S01 (the unpublished original blog) is never linked.
+- The site generator applies it automatically. Google Docs editing copies must be exported with `python3 scripts/export_docx.py OUT_DIR [files]` (linkify + pandoc), never with plain pandoc, so the Docs keep clickable source links.
+- When a Doc is regenerated as a new file, update `editing/gdocs.json` and the link in the index Doc in place (keep the index Doc's ID), and move the superseded Doc into the Drive subfolder "גרסה קודמת – ללא קישורים (לא לערוך)".

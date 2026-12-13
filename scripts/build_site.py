@@ -28,6 +28,12 @@ import re
 import shutil
 from pathlib import Path
 
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from citations import build_map, build_refs, linkify_all  # noqa: E402
+
+CITE_DIRS = {"blog", "manuscript", "paper", "book", "research"}
+
 import markdown
 from markdown.extensions.toc import slugify_unicode
 
@@ -172,6 +178,8 @@ class Site:
         self.csvs: list[str] = []
         self.written: list[str] = []
         gd = root / "editing" / "gdocs.json"
+        self.citemap = build_map(root)
+        self.refs = build_refs(root, self.citemap)
         self.gdocs = json.loads(gd.read_text(encoding="utf-8")).get("docs", {}) if gd.is_file() else {}
         self._collect()
 
@@ -292,7 +300,7 @@ class Site:
             extension_configs={"toc": {"slugify": slugify_unicode, "toc_depth": "2-3"}},
             output_format="html",
         )
-        body = md.convert(doc.text)
+        body = md.convert(linkify_all(doc.text, self.citemap, self.refs) if doc.folder in CITE_DIRS else doc.text)
         doc.toc_tokens = getattr(md, "toc_tokens", [])
         doc.html = self.rewrite_links(body, doc)
 
