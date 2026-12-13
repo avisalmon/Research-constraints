@@ -22,3 +22,7 @@ Selected OECD primary pages audited; operational four-gate hypothesis proposed. 
 
 ## Portal / אתר — 2026-12-12
 Redesigned bilingual landing page and generator with categorized links, quick access, full-text search and evidence matrix. Commits 39589821 and 34e7b6cf confirmed; live deployment and browser rendering not independently tested. / עיצוב מחדש של האתר והמחולל, ניווט לפי תוצרים, גישה מהירה, חיפוש ומטריצת ראיות. שני commits אושרו; הפריסה והתצוגה בדפדפן טרם נבדקו.
+
+## 2026-12-13 — current status (supersedes historical deliverables)
+Only bilingual blog, paper, book and portal are active. Lessons, lesson emails and presentation are discontinued; archived files preserved. AI01 assessment sections and evidence row exist. PD01 verified against publisher abstract and author manuscript Table 2; H05 proposed, not tested. Paper EN d0d3b4e0, HE 21ff3c84; book 50be88c2; matrix e2aa06c3. Strong pooled causal evidence for coaching, indirect and inconclusive for secondary AI-STEM. Hazzan book, prior review, original Compass audit, full comparative chapter and publication policy audit remain open. Portal refresh pending verification; generator may still expose legacy outputs.
+ארבעה תוצרים בלבד; הלמידה והמצגת נשמרות בארכיון. נוספו ראיות PD01 והשערה H05 למאמר ולספר; אין תיקוף של המודל. נותרו שחזור מקורות, השלמת השוואה ובדיקת מדיניות פרסום.
