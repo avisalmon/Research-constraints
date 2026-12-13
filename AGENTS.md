@@ -21,3 +21,10 @@ Push to `main` triggers `.github/workflows/research-index.yml`, which runs `scri
 
 ## Language
 Maintain synchronized Hebrew and English substantive outputs. The graduate profile is the enduring anchor. / לנהל תוצרים מסונכרנים בעברית ובאנגלית; דמות הבוגר היא העוגן הקבוע.
+
+## Editing workflow (Google Docs) — agreed with the author 2026-12-13
+- The author edits and comments in private Google Docs, one per deliverable unit (blog HE/EN, paper HE/EN, each book chapter per language), in the Drive folder "Innovation Within Constraints – editing". `editing/gdocs.json` maps each repo file to its Doc ID; the folder also holds an index Doc. Every site page with a Doc shows an "Edit" link.
+- **The repo Markdown is the source of truth.** When the author says he edited a Doc: read it with the Drive connector (`read_file_content` with `includeComments: true`), diff it against the Markdown, apply the text edits and act on each comment in the Markdown (both languages where relevant), rebuild the site, commit, and report what changed and which comments need his decision.
+- Before changing a file that has a Doc, check whether the Doc has unsynced edits (Drive `modifiedTime` later than `synced_at` in `editing/gdocs.json`) and sync them first.
+- After substantive repo changes to a file, refresh its Doc so the two match. Prefer updating the same Doc in place, so the author's link stays the same. If a new Doc must be created, update `editing/gdocs.json` and tell the author.
+- Docs are generated with `pandoc FILE -f gfm -t docx [-M dir=rtl -M lang=he]` and uploaded to Drive as converted Google Docs. Never share them publicly.

@@ -171,6 +171,8 @@ class Site:
         self.docs: dict[str, Doc] = {}
         self.csvs: list[str] = []
         self.written: list[str] = []
+        gd = root / "editing" / "gdocs.json"
+        self.gdocs = json.loads(gd.read_text(encoding="utf-8")).get("docs", {}) if gd.is_file() else {}
         self._collect()
 
     # -- discovery
@@ -388,9 +390,17 @@ class Site:
 {doc.html}
 </article>
 {chapnav}
-<p class="source-link"><a href="{BLOB_URL}{esc(doc.path)}">{esc(t['source'])}: <code dir="ltr">{esc(doc.path)}</code></a></p>"""
+<p class="source-link"><a href="{BLOB_URL}{esc(doc.path)}">{esc(t['source'])}: <code dir="ltr">{esc(doc.path)}</code></a>{self.edit_link(doc)}</p>"""
         alt = (doc.alt.out, t["switch"]) if doc.alt else None
         self.write(doc.out, self.page(doc.out, doc.title, body, doc.lang or "he", doc.dir, alt))
+
+    def edit_link(self, doc: Doc) -> str:
+        gid = self.gdocs.get(doc.path)
+        if not gid:
+            return ""
+        label = "עריכה והערות ב-Google Docs (למחבר)" if doc.lang != "en" else "Edit and comment in Google Docs (author)"
+        return (f' · <a class="edit-link" href="https://docs.google.com/document/d/{esc(gid)}/edit" '
+                f'rel="nofollow">✏️ {label}</a>')
 
     # -- book reading flow (one language at a time)
     def book_chapters(self, lang: str) -> list[Doc]:

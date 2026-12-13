@@ -6,6 +6,7 @@ on:
       - '**/*.md'
       - '**/*.csv'
       - 'scripts/**'
+      - 'editing/**'
       - '.github/workflows/research-index.yml'
   workflow_dispatch:
 permissions:
