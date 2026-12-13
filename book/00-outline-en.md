@@ -46,11 +46,11 @@ Why not wait for the next reform? The chapter draws on a century of "tinkering" 
 Each of the nine practical recommendations is examined in depth: the original idea, which foundations it serves, which constraint it works within, the existing mechanism it uses, the permissions it needs, cost and workload, equity and access risks, unintended consequences, how to pilot and evaluate it, and its scaling potential. All are labelled as proposals and analytic judgments. The tenth recommendation stays what it was in the original: an open invitation to teachers, with a design template rather than a prescription. A summary comparison table closes the chapter.
 
 ### Chapter 7. Working with AI: the graduate and the Compass
-**Status: planned.**
+**Status: drafted.** (`book/07-working-with-ai-he.md` / `-en.md`)
 What does "competence in working with AI" mean for a school graduate? The chapter presents the three levels of Israel's AI Education Compass and explains that the Compass aims its practical Level 2 at professionals; the proposal that every graduate reach Levels 1 and 2 is the author's extension and is argued as such. It reviews evidence that AI can help learning under strong design and harm it without guardrails, the risk of cognitive offloading, why domain knowledge matters more rather than less, and a paired assessment design (with AI and without it). It discloses the author's co-authorship of the Compass.
 
 ### Chapter 8. The graduate profile around the world
-**Status: in expansion** (files `book/graduate-profile-comparison-he.md` / `-en.md`).
+**Status: drafted (expanded).** (files `book/graduate-profile-comparison-he.md` / `-en.md`)
 A comparative chapter: how Israel, Singapore, Finland, New Zealand, British Columbia, US states and districts, Australia, Japan, South Korea, the OECD, UNESCO, the European Union and the International Baccalaureate define the desired graduate, and what links (or fails to link) the definition to curriculum, assessment and teacher education. The recurring finding: the vision text is rarely the problem; implementation capacity and assessment policy are.
 
 ---
@@ -58,11 +58,11 @@ A comparative chapter: how Israel, Singapore, Finland, New Zealand, British Colu
 ## Part III — From initiative to system
 
 ### Chapter 9. From pilot to system: evidence, scale and policy
-**Status: planned.**
+**Status: drafted.** (`book/09-pilot-to-system-he.md` / `-en.md`)
 How does a small initiative become part of how the system works? The chapter develops evaluation designs for the proposals (matched comparisons, cluster randomisation where feasible, non-inferiority margins for core learning, delayed and transfer measures), implementation outcomes, and the role of research–practice partnerships. It discusses how evidence should reach policy: through existing mechanisms such as the Experiments and Initiatives unit, director-general circulars and the bagrut's alternative-assessment routes, and through teacher-led second-generation adoption rather than central dissemination alone.
 
 ### Chapter 10. Risks, limits and an open research agenda
-**Status: planned.**
+**Status: drafted.** (`book/10-risks-and-research-agenda-he.md` / `-en.md`)
 What could go wrong, and what would show the book is wrong? The chapter collects the risks raised throughout: innovation islands, decoupling, selection bias and widening gaps, workload, goal drift toward measurable targets, and dependence on volunteers. It states the boundary condition: some graduate-profile qualities may plateau without structural change in assessment. It ends with the book's testable propositions (P1–P6) and invites researchers, teachers and policymakers to test them.
 
 ---
