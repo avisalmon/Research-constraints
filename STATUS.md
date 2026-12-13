@@ -1,28 +1,39 @@
-# Status — 2026-12-11
-- Initial scaffold: eight files created successfully.
-- Research question and five-stage model: provisional.
-- Literature review: prior work must be recovered and audited; no sources verified in this repository yet.
-- Manuscript: outline only.
-- Next: recover prior review, populate evidence matrix, compare adjacent frameworks.
-- Open decisions: target journal, authorship, geographic scope, review methodology.
+# Project status / סטטוס הפרויקט
 
-## 2026-12-12 / עדכון
-Three sources identified at publication/abstract level: Biesta, PDIA, Guskey. No full literature audit or established novelty. Hypothesis H01 and preliminary evaluation design developed. / שלושה מקורות זוהו ברמת הפרסום והתקציר; אין עדיין סקירה מלאה או הוכחת מקוריות. נוסחו השערה ומבחן ראשוני.
-learning/2026-12-12-he.md: 8e015c05dc15132378ed0f5b766c4cce2f970bbb
-learning/2026-12-12-en.md: 633a7a3bdaf5d734bcb357722bc25d64c6e4db2a
-research/2026-12-12-framework-bridge.md: 01324a829aae0781714f40a9cfa4395f64b42ab1
-Paper: conceptual increment; learning: bilingual lesson; presentation and book: directions only, not complete drafts. / מאמר: התקדמות רעיונית; למידה: שיעור דו-לשוני; מצגת וספר: כיווני פיתוח בלבד.
-Next: backward design, Clarke & Hollingsworth, recover prior review and Hazzan book. / בהמשך: השוואה למסגרות נוספות ושחזור סקירה וספר חזן.
+_Last updated: 2026-12-13 (Claude Code session). Earlier status entries are preserved in Git history._
 
-## 2026-12-12 evening / ערב
-R04–R06 verified at abstract/record level; OECD Teaching Compass is a substantial novelty challenge. H02 proposed, not tested. Paper: comparison note; learning: Dec 13 bilingual lesson; presentation: slide seed; book: chapter seed. Email not yet sent. / שלושה מקורות נבדקו ברמת תקציר; חפיפה מהותית ל-OECD; השערה H02 טרם נבדקה. שיעור דו-לשוני, גרעין שקף ופרק. טרם נשלח מייל.
+## Active deliverables / תוצרים פעילים
 
-## H03 / 2026-12-12
-Selected OECD primary pages audited; operational four-gate hypothesis proposed. Paper: research note; presentation and book: bilingual H03 increments; learning: existing Dec 13 lesson remains current, mastery unassessed, email pending. Next: compare gates against improvement science and implementation frameworks; recover prior review. / נבדקו עמודים נבחרים במקור OECD; הוצעו ארבעה תנאי סף. מאמר: מזכר מחקר; מצגת וספר: תוספות דו-לשוניות; למידה: שיעור 13 בדצמבר עדיין עדכני, שליטה לא נבדקה, מייל ממתין. בהמשך: השוואה למדעי השיפור וההטמעה ושחזור סקירה קודמת.
+| Deliverable | Files | State |
+|---|---|---|
+| A. Blog / בלוג | `blog/blog-he.md`, `blog/blog-en.md` | **Complete draft for author approval.** Based on the verified original (2026-12-11): nine original foundations + AI competence (10th), five constraints, ten recommendations (10th open to teachers), evolutionary strategy section, 7 sources. Not published externally. |
+| B. Paper / מאמר | `manuscript/paper-en.md` (~8,000 words body) | **Complete first draft (EN)**, conceptual-framework paper, APA 7, Journal of Educational Change style. 49 references marked `[verify]`. Hebrew version: pending. Claim IDs in brackets are for traceability and will be removed before submission. |
+| C. Book / ספר | `book/00-outline-*`, chapters 01–06 (HE+EN), `book/graduate-profile-comparison-*` | **Outline + six drafted chapters + comparative chapter (HE+EN)**, ~3,500–7,500 words each. Chapters 7, 9, 10 planned. |
+| D. Website / אתר | `index.html`, `site/`, `scripts/build_site.py` | **New bilingual generator** (RTL/LTR, per-page HTML, search, evidence table, bibliography, archive). Built by GitHub Action on push. |
 
-## Portal / אתר — 2026-12-12
-Redesigned bilingual landing page and generator with categorized links, quick access, full-text search and evidence matrix. Commits 39589821 and 34e7b6cf confirmed; live deployment and browser rendering not independently tested. / עיצוב מחדש של האתר והמחולל, ניווט לפי תוצרים, גישה מהירה, חיפוש ומטריצת ראיות. שני commits אושרו; הפריסה והתצוגה בדפדפן טרם נבדקו.
+## Evidence base / בסיס הראיות
+- `research/evidence_matrix.csv` — single master matrix, 122 records (A, T, PD, IM, OR, AI, S, C IDs) with verification level per record. Stream CSVs were merged into it.
+- `research/comparison-evidence.md` — GP01–GP35 graduate-profile sources (13 jurisdictions/frameworks).
+- `BIBLIOGRAPHY.md` — generated from the matrix.
+- `research/source-verification.md` — primary sources S01–S03 read directly.
+- Syntheses: `research/synthesis-assessment-teachers.md`, `research/synthesis-ai.md`, `research/originality-analysis.md`; `research/journal-options.md`.
 
-## 2026-12-13 — current status (supersedes historical deliverables)
-Only bilingual blog, paper, book and portal are active. Lessons, lesson emails and presentation are discontinued; archived files preserved. AI01 assessment sections and evidence row exist. PD01 verified against publisher abstract and author manuscript Table 2; H05 proposed, not tested. Paper EN d0d3b4e0, HE 21ff3c84; book 50be88c2; matrix e2aa06c3. Strong pooled causal evidence for coaching, indirect and inconclusive for secondary AI-STEM. Hazzan book, prior review, original Compass audit, full comparative chapter and publication policy audit remain open. Portal refresh pending verification; generator may still expose legacy outputs.
-ארבעה תוצרים בלבד; הלמידה והמצגת נשמרות בארכיון. נוספו ראיות PD01 והשערה H05 למאמר ולספר; אין תיקוף של המודל. נותרו שחזור מקורות, השלמת השוואה ובדיקת מדיניות פרסום.
+## Key findings / ממצאים מרכזיים
+1. **Originality:** no single component is new; the integration is partly new. Defensible contribution: (a) a non-compensatory initiative gate tied to the graduate profile and named constraints; (b) isomorphic teacher development as the scaling mechanism; (c) a periphery-to-core hypothesis under high-stakes exams. Closest precedents: OECD Teaching Compass 2025, NPDL (Fullan et al. 2018), Battelle Portrait of a Graduate, Israel MoE Experiments & Initiatives unit.
+2. **AI Compass:** the Compass assigns Level 2 to professionals; universal Levels 1–2 for every graduate is the author's extension. Level 1 universality is well supported; universal Level 2 is normatively defensible but has no direct evidence.
+3. **Constraints:** C2 (assessing human qualities) has the strongest support. C5 needs nuance: high stakes also produced real gains in some studies (Dee & Jacob 2011; Deming et al. 2016). C3 and C4 rest on indirect or older evidence.
+4. **Armony & Hazzan (pp. 62–68) verified:** the system leaves the technical-vs-symbolic contradiction to teachers ("double talk"). They expect radical change; the project proposes evolutionary change. The tension is addressed in the paper and in book chapter 2.
+5. **Retracted source:** Wang & Fan (2025) ChatGPT meta-analysis was retracted (May 2026). Do not cite as support.
+6. **Journals:** top candidates are Journal of Educational Change, The Curriculum Journal, Policy Futures in Education. Taylor & Francis AI policy (Nov 2026) is high-risk for AI-assisted drafting. Nothing submitted.
+
+## Blockers and decisions for the author / חסמים והחלטות
+- Approve or edit the blog before external publication.
+- Confirm the Compass author list and date from its title page; confirm the Hebrew ISBN of Armony & Hazzan (2026).
+- Decide on the AI-assistance disclosure wording and choose a target journal.
+- Verify the `[verify]` references against full text before submission.
+
+## Archived / בארכיון
+`learning/` and `presentation/` are discontinued (preserved, not developed).
+
+## Next / הבא
+Hebrew paper; book chapters 7 (AI and the Compass), 9 (from pilot to system), 10 (risks and research agenda); full-text verification of `[verify]` references; manual check of comparison quotations.

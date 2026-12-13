@@ -1,7 +1,12 @@
-# Innovation Within Constraints
+# Innovation Within Constraints / חדשנות בתוך אילוצים
 
-Working title: Innovation Within Constraints: A Framework for Transforming STEM Education in the Age of AI Without Systemic Reform.
+A Framework for Transforming STEM Education in the Age of Artificial Intelligence — research, writing and publication project led by Avi Salmon.
 
-This conceptual research project investigates how educators can achieve meaningful STEM education change within existing institutional constraints. The proposed five-stage framework is a hypothesis, not a validated intervention.
+**The graduate profile defines the direction. Institutional constraints shape the path. Practical initiatives enable movement. Teachers and students develop together.**
 
-See PROJECT_PLAN.md, STATUS.md, DECISIONS.md and manuscript/outline.md.
+Website: https://avisalmon.github.io/Research-constraints/
+
+- Blog: `blog/` · Paper: `manuscript/paper-en.md` · Book: `book/` · Evidence: `research/evidence_matrix.csv`, `BIBLIOGRAPHY.md`
+- Status: `STATUS.md` · Plan: `PROJECT_PLAN.md` · Agent instructions: `AGENTS.md`
+
+Work in progress: the framework is a conceptual proposal; its hypotheses have not been empirically validated.

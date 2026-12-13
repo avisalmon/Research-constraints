@@ -28,3 +28,12 @@ Four required bilingual outputs only: concise publication-ready blog, academic p
 
 ## Canonical author baseline — 2026-12-13
 Use the author's original blog, חינוך STEM בעידן הבינה המלאכותית – הנה מה שאפשר לעשות כבר היום, אם רק נרצה, latest Dec 11 version stem_education_blog_with_reference.pdf (Library), as canonical baseline. Retrieve full text before revising; preserve personal introduction, nine graduate attributes, five constraints, ten recommendations and Armoni/Hazzan reference. Integrate AI Compass levels 1 and 2. Do not replace original with generic new blog; existing research/blog-draft-he.md is noncanonical. Keep original private unless publication authorized. Accelerate by shared evidence and prose across blog, paper, book and portal; prioritize substantive increments over status reports.
+
+## Consolidated plan — 2026-12-13 (supersedes earlier task lists)
+Guiding principle: the graduate profile defines the direction; institutional constraints shape the path; practical initiatives enable movement; teachers and students develop together.
+1. **Blog** — done as draft (`blog/`); awaiting author approval.
+2. **Paper** — EN first draft done; next: HE version, full-text verification of references, journal choice (see `research/journal-options.md`), AI-disclosure wording. Present as a conceptual framework with propositions P1–P6.
+3. **Book** — outline + chapters 1–6 + comparative chapter drafted; next: chapter 7 (AI and the Compass), 9 (pilot to system: evidence, scale, policy), 10 (risks, limits, research agenda), preface, appendices (gate worksheet, glossary).
+4. **Website** — generator `scripts/build_site.py`; verify deployment after every substantial push.
+5. **Evidence** — single matrix `research/evidence_matrix.csv` + `research/comparison-evidence.md`; upgrade verification levels before publication.
+Book chapter map: 1 graduate profile anchor; 2 five constraints; 3 assessing what cannot be counted; 4 teachers learn as students learn; 5 evolution not revolution; 6 ten initiatives; 7 AI and the Compass; 8 international comparison; 9 from pilot to system; 10 risks and research agenda.
