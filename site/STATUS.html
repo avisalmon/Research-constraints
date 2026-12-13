@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Project status / סטטוס הפרויקט | חדשנות בתוך אילוצים / Innovation Within Constraints</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="">
+<a class="skip" href="#main">דילוג לתוכן</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../index.html"><span lang="he" dir="rtl">חדשנות בתוך אילוצים</span> <span lang="en" dir="ltr" class="brand-en">Innovation Within Constraints</span></a>
+    
+  </div>
+  <nav class="site-nav" aria-label="תפריט"><ul class="wrap"><li><a href="../index.html">בית</a></li><li><a href="blog/blog-he.html">בלוג</a></li><li><a href="manuscript/paper-en.html">מאמר</a></li><li><a href="book/index.html">ספר</a></li><li><a href="book/graduate-profile-comparison-he.html">השוואה</a></li><li><a href="evidence.html">ראיות</a></li><li><a href="STATUS.html" aria-current="page">סטטוס</a></li><li><a href="search.html">חיפוש</a></li></ul></nav>
+</header>
+<main id="main" class="wrap">
+<nav class="crumbs" aria-label="breadcrumb"><a href="../index.html">ניהול הפרויקט / <span lang="en" dir="ltr">Project</span></a></nav>
+<article class="doc" dir="auto">
+<details class="toc"><summary>תוכן העניינים</summary><ul><li class="lvl0"><a href="#active-deliverables-תוצרים-פעילים">Active deliverables / תוצרים פעילים</a></li><li class="lvl0"><a href="#evidence-base-בסיס-הראיות">Evidence base / בסיס הראיות</a></li><li class="lvl0"><a href="#key-findings-ממצאים-מרכזיים">Key findings / ממצאים מרכזיים</a></li><li class="lvl0"><a href="#blockers-and-decisions-for-the-author-חסמים-והחלטות">Blockers and decisions for the author / חסמים והחלטות</a></li><li class="lvl0"><a href="#archived-בארכיון">Archived / בארכיון</a></li><li class="lvl0"><a href="#next-הבא">Next / הבא</a></li></ul></details>
+<h1 id="project-status-סטטוס-הפרויקט">Project status / סטטוס הפרויקט</h1>
+<p><em>Last updated: 2026-12-13 (Claude Code session). Earlier status entries are preserved in Git history.</em></p>
+<h2 id="active-deliverables-תוצרים-פעילים">Active deliverables / תוצרים פעילים</h2>
+<table>
+<thead>
+<tr>
+<th>Deliverable</th>
+<th>Files</th>
+<th>State</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A. Blog / בלוג</td>
+<td><code>blog/blog-he.md</code>, <code>blog/blog-en.md</code></td>
+<td><strong>Complete draft for author approval.</strong> Based on the verified original (2026-12-11): nine original foundations + AI competence (10th), five constraints, ten recommendations (10th open to teachers), evolutionary strategy section, 7 sources. Not published externally.</td>
+</tr>
+<tr>
+<td>B. Paper / מאמר</td>
+<td><code>manuscript/paper-en.md</code> (~8,000 words body)</td>
+<td><strong>Complete first draft (EN)</strong>, conceptual-framework paper, APA 7, Journal of Educational Change style. 49 references marked <code>[verify]</code>. Hebrew version: pending. Claim IDs in brackets are for traceability and will be removed before submission.</td>
+</tr>
+<tr>
+<td>C. Book / ספר</td>
+<td><code>book/00-outline-*</code>, chapters 01–06 (HE+EN), <code>book/graduate-profile-comparison-*</code></td>
+<td><strong>Outline + six drafted chapters + comparative chapter (HE+EN)</strong>, ~3,500–7,500 words each. Chapters 7, 9, 10 planned.</td>
+</tr>
+<tr>
+<td>D. Website / אתר</td>
+<td><code>index.html</code>, <code>site/</code>, <code>scripts/build_site.py</code></td>
+<td><strong>New bilingual generator</strong> (RTL/LTR, per-page HTML, search, evidence table, bibliography, archive). Built by GitHub Action on push.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="evidence-base-בסיס-הראיות">Evidence base / בסיס הראיות</h2>
+<ul>
+<li><code>research/evidence_matrix.csv</code> — single master matrix, 122 records (A, T, PD, IM, OR, AI, S, C IDs) with verification level per record. Stream CSVs were merged into it.</li>
+<li><code>research/comparison-evidence.md</code> — GP01–GP35 graduate-profile sources (13 jurisdictions/frameworks).</li>
+<li><code>BIBLIOGRAPHY.md</code> — generated from the matrix.</li>
+<li><code>research/source-verification.md</code> — primary sources S01–S03 read directly.</li>
+<li>Syntheses: <code>research/synthesis-assessment-teachers.md</code>, <code>research/synthesis-ai.md</code>, <code>research/originality-analysis.md</code>; <code>research/journal-options.md</code>.</li>
+</ul>
+<h2 id="key-findings-ממצאים-מרכזיים">Key findings / ממצאים מרכזיים</h2>
+<ol>
+<li><strong>Originality:</strong> no single component is new; the integration is partly new. Defensible contribution: (a) a non-compensatory initiative gate tied to the graduate profile and named constraints; (b) isomorphic teacher development as the scaling mechanism; (c) a periphery-to-core hypothesis under high-stakes exams. Closest precedents: OECD Teaching Compass 2025, NPDL (Fullan et al. 2018), Battelle Portrait of a Graduate, Israel MoE Experiments &amp; Initiatives unit.</li>
+<li><strong>AI Compass:</strong> the Compass assigns Level 2 to professionals; universal Levels 1–2 for every graduate is the author's extension. Level 1 universality is well supported; universal Level 2 is normatively defensible but has no direct evidence.</li>
+<li><strong>Constraints:</strong> C2 (assessing human qualities) has the strongest support. C5 needs nuance: high stakes also produced real gains in some studies (Dee &amp; Jacob 2011; Deming et al. 2016). C3 and C4 rest on indirect or older evidence.</li>
+<li><strong>Armony &amp; Hazzan (pp. 62–68) verified:</strong> the system leaves the technical-vs-symbolic contradiction to teachers ("double talk"). They expect radical change; the project proposes evolutionary change. The tension is addressed in the paper and in book chapter 2.</li>
+<li><strong>Retracted source:</strong> Wang &amp; Fan (2025) ChatGPT meta-analysis was retracted (May 2026). Do not cite as support.</li>
+<li><strong>Journals:</strong> top candidates are Journal of Educational Change, The Curriculum Journal, Policy Futures in Education. Taylor &amp; Francis AI policy (Nov 2026) is high-risk for AI-assisted drafting. Nothing submitted.</li>
+</ol>
+<h2 id="blockers-and-decisions-for-the-author-חסמים-והחלטות">Blockers and decisions for the author / חסמים והחלטות</h2>
+<ul>
+<li>Approve or edit the blog before external publication.</li>
+<li>Confirm the Compass author list and date from its title page; confirm the Hebrew ISBN of Armony &amp; Hazzan (2026).</li>
+<li>Decide on the AI-assistance disclosure wording and choose a target journal.</li>
+<li>Verify the <code>[verify]</code> references against full text before submission.</li>
+</ul>
+<h2 id="archived-בארכיון">Archived / בארכיון</h2>
+<p><code>learning/</code> and <code>presentation/</code> are discontinued (preserved, not developed).</p>
+<h2 id="next-הבא">Next / הבא</h2>
+<p>Hebrew paper; book chapters 7 (AI and the Compass), 9 (from pilot to system), 10 (risks and research agenda); full-text verification of <code>[verify]</code> references; manual check of comparison quotations.</p>
+</article>
+<p class="source-link"><a href="https://github.com/avisalmon/Research-constraints/blob/main/STATUS.md">קובץ המקור ב-GitHub: <code dir="ltr">STATUS.md</code></a></p>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="disclaimer"><strong>עבודה בתהליך; ההשערות טרם תוקפו.</strong> <span lang="en" dir="ltr">Work in progress; hypotheses not validated.</span></p>
+    <p><a href="https://github.com/avisalmon/Research-constraints">GitHub: avisalmon/Research-constraints</a> · <a href="downloads.html">קבצי מקור / Source files</a> · <a href="archive.html">ארכיון / Archive</a></p>
+  </div>
+</footer>
+</body>
+</html>

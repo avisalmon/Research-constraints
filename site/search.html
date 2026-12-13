@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>חיפוש / Search | חדשנות בתוך אילוצים / Innovation Within Constraints</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="">
+<a class="skip" href="#main">דילוג לתוכן</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../index.html"><span lang="he" dir="rtl">חדשנות בתוך אילוצים</span> <span lang="en" dir="ltr" class="brand-en">Innovation Within Constraints</span></a>
+    
+  </div>
+  <nav class="site-nav" aria-label="תפריט"><ul class="wrap"><li><a href="../index.html">בית</a></li><li><a href="blog/blog-he.html">בלוג</a></li><li><a href="manuscript/paper-en.html">מאמר</a></li><li><a href="book/index.html">ספר</a></li><li><a href="book/graduate-profile-comparison-he.html">השוואה</a></li><li><a href="evidence.html">ראיות</a></li><li><a href="STATUS.html">סטטוס</a></li><li><a href="search.html" aria-current="page">חיפוש</a></li></ul></nav>
+</header>
+<main id="main" class="wrap">
+<h1>חיפוש <span lang="en" dir="ltr" class="en-sub">/ Search</span></h1>
+<form class="search-form" role="search" onsubmit="return false">
+  <label for="q">חיפוש בכל החומרים / Search all materials</label>
+  <input id="q" type="search" autocomplete="off" placeholder="מונח, מקור, חוקר… / term, source, author…">
+  <label class="inline"><input type="checkbox" id="arch"> כולל ארכיון / include archive</label>
+</form>
+<p id="count" aria-live="polite"></p>
+<ol id="results" class="results"></ol>
+<noscript><p>החיפוש דורש JavaScript. <a href="downloads.html">רשימת כל הקבצים / All files</a></p></noscript>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="disclaimer"><strong>עבודה בתהליך; ההשערות טרם תוקפו.</strong> <span lang="en" dir="ltr">Work in progress; hypotheses not validated.</span></p>
+    <p><a href="https://github.com/avisalmon/Research-constraints">GitHub: avisalmon/Research-constraints</a> · <a href="downloads.html">קבצי מקור / Source files</a> · <a href="archive.html">ארכיון / Archive</a></p>
+  </div>
+</footer>
+<script>
+(function(){var data=null,q=document.getElementById('q'),arch=document.getElementById('arch'),out=document.getElementById('results'),cnt=document.getElementById('count');
+function norm(s){return (s||'').toLowerCase().replace(/[֑-ׇ]/g,'')}
+function el(t,txt){var e=document.createElement(t);if(txt!=null)e.textContent=txt;return e}
+function run(){if(!data)return;var s=norm(q.value.trim());out.replaceChildren();
+try{history.replaceState(null,'',s?'?q='+encodeURIComponent(q.value.trim()):location.pathname)}catch(e){}
+if(!s){cnt.textContent='';return}var n=0;data.forEach(function(d){if(d.a&&!arch.checked)return;var tt=norm(d.t),tx=norm(d.x),i=tx.indexOf(s);
+if(tt.indexOf(s)<0&&i<0)return;n++;var li=el('li'),a=el('a',d.t);a.href=d.u;a.dir='auto';li.appendChild(a);
+var meta=el('small',d.p+(d.a?' · ארכיון / archive':''));meta.dir='ltr';li.appendChild(meta);
+if(i>-1){var st=Math.max(0,i-80),sn=el('p');sn.dir='auto';sn.className='snippet';sn.appendChild(document.createTextNode((st?'…':'')+d.x.slice(st,i)));
+var m=el('mark',d.x.slice(i,i+s.length));sn.appendChild(m);sn.appendChild(document.createTextNode(d.x.slice(i+s.length,i+s.length+120)+'…'));li.appendChild(sn)}
+out.appendChild(li)});cnt.textContent=n+' תוצאות / results'}
+q.addEventListener('input',run);arch.addEventListener('change',run);
+var p=new URLSearchParams(location.search).get('q');if(p)q.value=p;
+fetch('search-index.json').then(function(r){return r.json()}).then(function(j){data=j;run()}).catch(function(){cnt.textContent='לא ניתן לטעון את אינדקס החיפוש / Could not load the search index'})})();
+</script>
+</body>
+</html>

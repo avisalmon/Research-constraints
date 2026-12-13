@@ -1,19 +1,37 @@
-name: Refresh research portal
+name: Build research site
 on:
   push:
     branches: [main]
-    paths: ['**/*.md', 'scripts/build_index.py', '.github/workflows/research-index.yml']
+    paths:
+      - '**/*.md'
+      - '**/*.csv'
+      - 'scripts/**'
+      - '.github/workflows/research-index.yml'
   workflow_dispatch:
 permissions:
   contents: write
+concurrency:
+  group: research-site
+  cancel-in-progress: false
 jobs:
-  refresh:
+  build:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: python3 scripts/build_index.py
-      - run: |
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install --upgrade markdown
+      - run: python scripts/build_site.py
+      - name: Commit generated site if changed
+        run: |
           git config user.name "Research portal bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add index.html
-          git diff --cached --quiet || (git commit -m "Refresh research portal" && git push)
+          git add -A index.html site .nojekyll
+          if git diff --cached --quiet; then
+            echo "No changes to the generated site."
+          else
+            git commit -m "Rebuild research site"
+            git pull --rebase origin main
+            git push
+          fi

@@ -1,3 +1,5 @@
+# DEPRECATED / UNUSED: replaced by scripts/build_site.py (see .github/workflows/research-index.yml).
+# Kept for reference only; the workflow no longer runs this script.
 from pathlib import Path
 import json
 root = Path(__file__).resolve().parents[1]
