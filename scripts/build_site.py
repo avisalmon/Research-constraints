@@ -69,6 +69,13 @@ T = {  # UI strings
     },
 }
 
+BOOK_ORDER = [  # reading order of book chapters (pair keys without -he/-en)
+    "book/00-outline", "book/01-graduate-profile-anchor", "book/02-five-constraints",
+    "book/03-assessing-what-matters", "book/04-teachers-learn", "book/05-evolution-not-revolution",
+    "book/06-ten-initiatives", "book/07-working-with-ai", "book/graduate-profile-comparison",
+    "book/08-graduate-profile-comparison", "book/09-pilot-to-system", "book/10-risks-and-research-agenda",
+]
+
 THESIS_HE = ("דמות הבוגר קובעת את הכיוון. האילוצים המוסדיים מעצבים את הדרך. "
              "יוזמות מעשיות מאפשרות תנועה. מורים ותלמידים מתפתחים יחד.")
 THESIS_EN = ("The graduate profile defines the direction. Institutional constraints shape the path. "
@@ -84,7 +91,7 @@ FOUNDATIONS = [
     ("חשיבה מערכתית ושילוב רב-תחומי", "Systems thinking & multidisciplinary integration"),
     ("חשיבה הומניסטית", "Humanistic thinking"),
     ("יסודות חזקים במדעים ובמתמטיקה, ואנגלית", "Strong scientific & mathematical foundations, and English"),
-    ("מסוגלות בעבודה עם בינה מלאכותית — רמות 1–2 במצפן", "Competence in working with AI — Compass levels 1–2"),
+    ("מסוגלות בעבודה עם בינה מלאכותית — רמת המשתמש (רמה 1) במצפן", "Competence in working with AI — Compass User level (Level 1)"),
 ]
 
 FRAMEWORK = [
@@ -374,14 +381,78 @@ class Site:
             archived = ('<p class="note">חומר בארכיון — המסלול הופסק ונשמר לתיעוד. '
                         '<span lang="en" dir="ltr">Archived material — this track was discontinued.</span></p>')
         lang_attr = f' lang="{doc.lang}"' if doc.lang else ""
+        chapnav = self.chapter_nav(doc)
         body = f"""{crumbs}{archived}
 <article class="doc"{lang_attr} dir="{doc.dir}">
 {toc}
 {doc.html}
 </article>
+{chapnav}
 <p class="source-link"><a href="{BLOB_URL}{esc(doc.path)}">{esc(t['source'])}: <code dir="ltr">{esc(doc.path)}</code></a></p>"""
         alt = (doc.alt.out, t["switch"]) if doc.alt else None
         self.write(doc.out, self.page(doc.out, doc.title, body, doc.lang or "he", doc.dir, alt))
+
+    # -- book reading flow (one language at a time)
+    def book_chapters(self, lang: str) -> list[Doc]:
+        out = []
+        for key in BOOK_ORDER:
+            d = self.docs.get(f"{key}-{lang}.md")
+            if d:
+                out.append(d)
+        return out
+
+    def chapter_nav(self, doc: Doc) -> str:
+        if doc.folder != "book" or doc.lang not in ("he", "en"):
+            return ""
+        chs = self.book_chapters(doc.lang)
+        if doc not in chs:
+            return ""
+        i = chs.index(doc)
+        he = doc.lang == "he"
+        lab_prev, lab_next = ("הפרק הקודם", "הפרק הבא") if he else ("Previous chapter", "Next chapter")
+        full = "site/book/book-he.html" if he else "site/book/book-en.html"
+        parts = []
+        if i > 0:
+            p = chs[i - 1]
+            parts.append(f'<a rel="prev" href="{esc(rel(doc.out, p.out))}"><small>{lab_prev}</small>{esc(p.title)}</a>')
+        else:
+            parts.append("<span></span>")
+        if i + 1 < len(chs):
+            n = chs[i + 1]
+            parts.append(f'<a rel="next" href="{esc(rel(doc.out, n.out))}"><small>{lab_next}</small>{esc(n.title)}</a>')
+        whole = ("הספר כולו בעמוד אחד" if he else "Whole book on one page")
+        idx = ("תוכן הספר" if he else "Book contents")
+        return (f'<nav class="chapter-nav" dir="{doc.dir}" lang="{doc.lang}" aria-label="{idx}">{"".join(parts)}</nav>'
+                f'<p dir="{doc.dir}" lang="{doc.lang}"><a href="{esc(rel(doc.out, "site/book/index.html"))}">{idx}</a> · '
+                f'<a href="{esc(rel(doc.out, full))}">{whole}</a></p>')
+
+    def book_pages(self):
+        out = "site/book/index.html"
+        cols = []
+        for lang, head, sub, full_lab in (("he", "הספר בעברית", "קריאה רציפה בעברית", "הספר כולו בעמוד אחד"),
+                                          ("en", "The book in English", "Continuous reading in English", "Whole book on one page")):
+            chs = self.book_chapters(lang)
+            d = "rtl" if lang == "he" else "ltr"
+            items = "".join(f'<li><a href="{esc(rel(out, c.out))}">{esc(c.title)}</a></li>' for c in chs)
+            full = f"site/book/book-{lang}.html"
+            cols.append(f'<section lang="{lang}" dir="{d}"><h2>{head}</h2><p>{sub} · '
+                        f'<a href="{esc(rel(out, full))}">{full_lab}</a></p><ol start="0">{items}</ol></section>')
+            # whole-book page per language
+            body = "\n<hr class=\"chapter-break\">\n".join(
+                f'<section id="ch-{Path(c.path).stem}">{c.html}</section>' for c in chs)
+            title = "חדשנות בתוך אילוצים — הספר" if lang == "he" else "Innovation Within Constraints — the book"
+            toc = "".join(f'<li><a href="#ch-{Path(c.path).stem}">{esc(c.title)}</a></li>' for c in chs)
+            page_body = (f'<article class="doc" lang="{lang}" dir="{d}"><h1>{esc(title)}</h1>'
+                         f'<details class="toc" open><summary>{"תוכן העניינים" if lang == "he" else "Contents"}</summary><ol start="0">{toc}</ol></details>'
+                         f'{body}</article>')
+            other = "en" if lang == "he" else "he"
+            self.write(full, self.page(full, title, page_body, lang, d,
+                                       (f"site/book/book-{other}.html", T[lang]["switch"])))
+        notes = [d for d in self.docs.values() if d.folder == "book"
+                 and d not in self.book_chapters("he") and d not in self.book_chapters("en")]
+        extra = (f'<h2>{bi("טיוטות עבודה", "Working notes")}</h2>{self.doc_list(out, notes)}' if notes else "")
+        body = f'<h1>{bi("ספר", "Book")}</h1><div class="book-toc">{"".join(cols)}</div>{extra}'
+        self.write(out, self.page(out, "ספר / Book", body))
 
     # -- listings
     def doc_list(self, out: str, docs: list[Doc]) -> str:
@@ -633,6 +704,7 @@ class Site:
         for d in self.docs.values():
             self.doc_page(d)
         self.section_pages()
+        self.book_pages()
         self.downloads_page()
         self.table_page("research/evidence_matrix.csv", "site/evidence.html", "מטריצת הראיות", "Evidence matrix",
                         '<p>כל טענה עם מקור, סוג מחקר, חוזק ראיות, מגבלות וראיות נגד. לחצו על כותרת עמודה למיון. '
@@ -702,20 +774,30 @@ CSS = r"""/* Innovation Within Constraints — site stylesheet (generated by scr
 --font:"Segoe UI","Noto Sans Hebrew","Noto Sans",Arial,"Helvetica Neue",sans-serif;--mono:ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",monospace}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.7 var(--font)}
+body{margin:0;overflow-x:clip;background:var(--bg);color:var(--ink);font:1rem/1.7 var(--font)}
 .wrap{max-width:62rem;margin-inline:auto;padding-inline:1rem}
 body.wide .wrap{max-width:96rem}
 a{color:var(--accent);text-underline-offset:.15em}
 a:hover{text-decoration-thickness:2px}
 :focus-visible{outline:3px solid var(--focus);outline-offset:2px;border-radius:2px}
-.skip{position:absolute;inset-inline-start:-999px;top:0;background:var(--ink);color:#fff;padding:.5rem 1rem;z-index:10}
-.skip:focus{inset-inline-start:0}
+.skip{position:absolute;inset-inline-start:0;top:-10rem;background:var(--ink);color:#fff;padding:.5rem 1rem;z-index:10}
+.skip:focus{top:0}
 code{font-family:var(--mono);font-size:.88em;background:#eef1f4;padding:.05em .3em;border-radius:3px}
 pre{background:#f1f3f5;border:1px solid var(--line);border-radius:6px;padding:1rem;overflow:auto;direction:ltr;text-align:left}
 pre code{background:none;padding:0}
 img{max-width:100%;height:auto}
 /* header */
-.site-header{background:var(--panel);border-bottom:1px solid var(--line)}
+.site-header{background:var(--panel);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:100;box-shadow:0 1px 4px rgba(0,0,0,.06)}
+html{scroll-padding-top:7.5rem}
+@media (max-width:40rem){.header-inner{padding-block:.4rem}.brand-en{display:none}html{scroll-padding-top:6rem}}
+.chapter-nav{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin:2rem 0 1rem;padding-top:1rem;border-top:1px solid var(--line)}
+.chapter-nav a{display:block;max-width:48%;text-decoration:none;border:1px solid var(--line);border-radius:8px;padding:.6rem .9rem;background:var(--panel)}
+.chapter-nav small{display:block;color:var(--muted)}
+.book-toc{display:grid;grid-template-columns:repeat(auto-fit,minmax(18rem,1fr));gap:1.5rem}
+.book-toc section{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:1rem 1.25rem}
+.book-toc ol{padding-inline-start:1.4rem}
+.book-toc li{margin:.35rem 0}
+.chapter-break{border:0;border-top:2px solid var(--line);margin:3rem 0}
 .header-inner{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.5rem;padding-block:.75rem}
 .brand{font-weight:700;color:var(--ink);text-decoration:none;font-size:1.05rem;line-height:1.3}
 .brand-en{display:block;font-weight:400;color:var(--muted);font-size:.85rem}

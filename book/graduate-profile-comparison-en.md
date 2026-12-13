@@ -1,4 +1,4 @@
-# The Graduate Profile Around the World: A Comparative Analysis
+# Chapter 8. The Graduate Profile Around the World: A Comparative Analysis
 
 *Standalone book chapter. Evidence base: `research/comparison-evidence.md` (IDs GP01–GP35). Quotations are as returned by an automated reader from the sources listed; they must be checked against the originals, with page numbers added, before print.*
 
