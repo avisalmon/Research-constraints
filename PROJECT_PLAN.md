@@ -25,3 +25,6 @@ Selected OECD primary pages audited; operational four-gate hypothesis proposed. 
 
 ## Superseding deliverables — 2026-12-13
 Four required bilingual outputs only: concise publication-ready blog, academic paper, book, and central website. Stop separate learning lessons and standalone presentation development; preserve existing work. Prioritize research and finished prose. Graduate profile remains the anchor; comparative chapter and AI Compass levels 1 and 2 are mandatory. / ארבעה תוצרים בלבד: בלוג תמציתי לפרסום, מאמר אקדמי, ספר ואתר מרכז. לבטל מסלול לימודי ומצגת עצמאית, לשמר חומר קיים. דמות הבוגר כעוגן, השוואה בינלאומית ורמות 1–2 במצפן.
+
+## Canonical author baseline — 2026-12-13
+Use the author's original blog, חינוך STEM בעידן הבינה המלאכותית – הנה מה שאפשר לעשות כבר היום, אם רק נרצה, latest Dec 11 version stem_education_blog_with_reference.pdf (Library), as canonical baseline. Retrieve full text before revising; preserve personal introduction, nine graduate attributes, five constraints, ten recommendations and Armoni/Hazzan reference. Integrate AI Compass levels 1 and 2. Do not replace original with generic new blog; existing research/blog-draft-he.md is noncanonical. Keep original private unless publication authorized. Accelerate by shared evidence and prose across blog, paper, book and portal; prioritize substantive increments over status reports.
