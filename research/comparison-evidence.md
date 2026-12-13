@@ -35,7 +35,7 @@ Compiled 2026-12-13 for book/graduate-profile-comparison-en.md (and HE mirror). 
 - Interpretation: Israel has an explicit, comprehensive graduate profile (GP07/08). The documented gaps lie in implementation capacity (GP09, GP10) and in unstable assessment policy (GP11, GP13), not in the vision text.
 
 ### GP06 — Israeli AI Education Compass (2026). Kept as previously defined.
-*מצפן למדיניות חינוך, הכשרה ויישום מושכל של בינה מלאכותית בישראל* (July 2026). A policy proposal co-authored by the project author, not binding policy. Level 1: critical, safe and ethical use. Level 2: cooperative AI work, domain depth, systems thinking, coding and APIs. The universal "every graduate attains levels 1–2" target is this project's normative proposal, not attributed to the compass. Verification: source excerpts inspected earlier (research/ai-education-compass-integration.md). Public URL pending, so nothing new was verified today.
+*מצפן למדיניות חינוך, הכשרה ויישום מושכל של בינה מלאכותית בישראל* (July 2026). A policy proposal co-authored by the project author, not binding policy. Level 1 (User, for the whole population): prompting, critical thinking, ethics and responsible use, future-oriented thinking/self-learning, keeping the human spirit above the machine. Level 2 (Practical, for professionals): cooperative AI work, domain depth, systems thinking, coding and APIs. **Author decision 2026-12-13:** the graduate target is Level 1 only, with the Compass's Level-1 emphases, matching the Compass's own audience for Level 1; Level 2 is not part of the graduate profile. (This supersedes the earlier "every graduate attains levels 1–2" wording.) Verification: source excerpts inspected earlier (research/ai-education-compass-integration.md). Public URL pending, so nothing new was verified today.
 
 ---
 
@@ -266,7 +266,7 @@ Caution: the matrix compares documents of different types (statute-backed nation
 
 4. **Assessment policy is unstable.** Israel's Bagrut reform was introduced in 2022 and cancelled in 2023 (GP11), and the Meitzav was suspended in 2026 (GP13). New Zealand is replacing NCEA by 2028–2030 (GP20). Profiles stay; the assessment instruments meant to carry them keep changing.
 
-5. **AI is newly explicit in only a few frameworks.** AI appears explicitly in the EU Recommendation (2018), DigComp 2.2, UNESCO 2024 and Korea's 2022 curriculum (digital and AI literacy). Israel's 2021 profile names digital literacy but not AI. Among the documents examined, practical system building (GP06 level 2) has its closest analogue in UNESCO's "AI system design" and "Create" level.
+5. **AI is newly explicit in only a few frameworks.** AI appears explicitly in the EU Recommendation (2018), DigComp 2.2, UNESCO 2024 and Korea's 2022 curriculum (digital and AI literacy). Israel's 2021 profile names digital literacy but not AI. Among the documents examined, practical system building (GP06 level 2, which the Compass assigns to professionals and which is not part of the graduate target) has its closest analogue in UNESCO's "AI system design" and "Create" level.
 
 6. **Teacher development is the weakest link.** The EU, UNESCO 2021 and the OECD Teaching Compass make the link to teacher development explicit. National vision pages rarely do, and the gap studies repeatedly cite inadequate teacher support.
 

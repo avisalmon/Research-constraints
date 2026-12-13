@@ -6,7 +6,7 @@
 ## Research protocol
 - Never invent references, quotations, DOIs, page numbers or findings. Record the verification level of every source (full text / abstract / bibliographic / secondary) in `research/evidence_matrix.csv`, the single master evidence matrix. Reuse its stable IDs (A, T, PD, IM, OR, AI, S, GP) in all deliverables.
 - Distinguish established evidence, theoretical argument, indirect evidence, policy, the author's normative proposals and hypotheses.
-- Universal AI Compass Levels 1–2 for every graduate is **the author's extension**; the Compass targets Level 2 at professionals.
+- The AI foundation (foundation 10) targets **Compass Level 1 (User level) only**, with the Compass's own Level-1 emphases (prompting, critical thinking, ethics and responsible use, future-oriented self-learning, human values above the machine); the Compass addresses Level 1 to the whole population, so the target aligns with it. Level 2 is assigned by the Compass to professionals and is **not** part of the graduate profile; mention it only as such or as optional enrichment (author decision 2026-12-13). Keep the co-authorship disclosure.
 - Recommendation 10 is deliberately left open to teachers. Never replace it.
 - Do not claim systematic-review completeness.
 

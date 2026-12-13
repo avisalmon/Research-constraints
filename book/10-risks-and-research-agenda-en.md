@@ -48,7 +48,7 @@ Selection bias also affects the *evidence*. Pilots run in volunteer schools with
 
 Time in school is close to zero-sum. A week of thematic learning, hours released for projects, AI work embedded in physics: each takes time from something. The book's answer is the non-inferiority margin on delayed, AI-free measures of core knowledge (Chapter 9). That answer is only as good as its implementation. Margins can be set generously after the fact; delayed tests can be skipped; "core knowledge" can be measured on whatever is easiest.
 
-The risk is sharpest for the tenth foundation. The project's AI synthesis notes that a universal Level 2 target, especially its coding and API strand, cannot be met through a stand-alone course; it must be embedded in subject learning, which raises demands on both time and teacher development (`research/synthesis-ai.md`). There is no evidence on its displacement effects.
+The risk is sharpest for the tenth foundation. The project's AI synthesis notes that AI competence cannot be built through a stand-alone course; even at the Compass's User level (Level 1), judging AI output depends on domain knowledge, so the competence must be embedded in subject learning, which raises demands on both time and teacher development (`research/synthesis-ai.md`). There is no evidence on its displacement effects.
 
 ## Risk 4: teacher workload and burnout
 
@@ -62,11 +62,11 @@ The graduate profile centres qualities that are hard to measure. Chapter 3 argue
 
 The book's answer is to use evidence of behaviour and work (samples, redesign tasks, carry-over) for learning, not for high-stakes judgement, and never to confuse the proxy with the quality. That is a principle, not a solution. If a ministry began to reward schools for "curiosity scores," the framework would have produced the opposite of its intent.
 
-## Risk 6: universal AI Level 2 is unproven
+## Risk 6: universal AI competence at Level 1 is harder to deliver than it looks
 
-The AI Education Compass defines three levels and assigns its practical Level 2 to professionals [S03]. The proposal that every graduate should reach Levels 1 and 2 is the author's normative extension, and the author is a co-author of the Compass. International frameworks support something like a universal Level 1; they give only partial support for a universal Level 2 [AI02]. There is no direct evidence that every student can reach it, especially in coding and system building, and none on its equity effects (`research/synthesis-ai.md`).
+The AI Education Compass defines three levels [S03]. The graduate target in this book is its User level (Level 1), which the Compass itself addresses to the whole population; the practical Level 2 is assigned to professionals and is not part of the graduate profile. The author is a co-author of the Compass. International frameworks broadly support a universal AI literacy of this kind [AI02]. The risk lies less in the target than in its delivery: whether students learn critical use or only practise delegation (cognitive offloading), whether teachers have the capacity to teach it inside their subjects, and whether critical use can be validly assessed (`research/synthesis-ai.md`).
 
-The evidence that does exist calls for caution about design. In a classroom field experiment, students' performance with AI assistance diverged from their independent learning (Bastani et al., 2025) [AI01]. In a lab experiment, AI support improved essay scores but not knowledge gain or transfer (Fan et al., 2025) [AI12]. Instructional support that helps novices can become redundant or harmful for more knowledgeable learners, and the reverse risk applies to students who supervise AI before they have the domain knowledge to judge it [AI18]. A universal Level 2 should be presented, and evaluated, as a proposal with a stage-adapted version still to be designed.
+The evidence that does exist calls for caution about design. In a classroom field experiment, students' performance with AI assistance diverged from their independent learning (Bastani et al., 2025) [AI01]. In a lab experiment, AI support improved essay scores but not knowledge gain or transfer (Fan et al., 2025) [AI12]. Instructional support that helps novices can become redundant or harmful for more knowledgeable learners, and the reverse risk applies to students who supervise AI before they have the domain knowledge to judge it [AI18]. Level 1's emphases on critical thinking, verification and human judgment should therefore be taught inside subject learning and evaluated, as a proposal to be piloted, with process evidence and delayed, AI-free measures of core knowledge.
 
 ## Risk 7: "within constraints" can legitimise constraints that should change
 
@@ -107,7 +107,7 @@ The framework is worth adopting only if it is worth testing. The project has sta
 Beyond these, several open questions deserve research in their own right:
 
 1. Which graduate-profile qualities can be developed within current constraints, and which plateau (P6)? This is the most policy-relevant question the book raises.
-2. What does a developmentally appropriate "Level 2, school stage" look like, and can all students reach it without displacing core learning?
+2. How can critical, responsible use of AI at the Compass's User level (Level 1) be validly assessed in school, and can all students reach it without displacing core learning?
 3. How do equity effects differ between opt-in and universal versions of the same initiative?
 4. What has Israel's Experiments and Initiatives unit learned over its history about which school experiments spread? The Brookdale retrospective has not yet been read [OR13].
 5. How do comparable systems, Singapore above all, sustain pedagogical initiative inside high-stakes exams [OR10]?
@@ -134,7 +134,7 @@ The essay ended by saying that much of this can be done today, if only we want t
 ## Key takeaways
 
 - No individual component of the framework is original; the OECD Teaching Compass and NPDL cover most of its conceptual space, and Israel's Experiments and Initiatives unit much of its mechanism. Its defensible contribution is a narrow, testable specification.
-- The main risks are islands and decoupling, equity and selection bias, curriculum displacement, teacher workload and dependence on champions, distorted measurement of dispositions, and an unproven universal AI Level 2.
+- The main risks are islands and decoupling, equity and selection bias, curriculum displacement, teacher workload and dependence on champions, distorted measurement of dispositions, and the difficulty of teaching and assessing critical AI use (Compass Level 1) for every student.
 - "Within constraints" must not legitimise constraints that should change; escalation is part of the framework, and P6 makes the boundary testable.
 - Armony and Hazzan's case for radical change, and evidence that high stakes can help some students, are serious counterarguments.
 - Propositions P1–P6 and hypotheses H02, H03 and H05 state what would show the framework is wrong.

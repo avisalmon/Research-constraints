@@ -1,4 +1,6 @@
 # AI and STEM education: evidence synthesis for a universal Compass Level 1–2 graduate target
+
+> **Note, 2026-12-13.** By author decision, the project's graduate target is now the Compass's User level (**Level 1**) only, with the Compass's Level-1 emphases; Level 2 is assigned by the Compass to professionals and is not part of the graduate profile. The evidence below is unchanged. Conclusions here about a universal Level 2 (sections 1–2, 3–5 implications, 7) are no longer about the graduate target; the findings on design, cognitive offloading, domain knowledge and assessment still apply to Level 1.
 Date: 2026-12-13. Status: working synthesis built on `research/evidence_matrix.csv` (AI02–AI25) and `research/evidence_matrix.csv` (AI01). It is not a systematic review, and no reproducible search protocol was used. Verification levels for each claim are recorded in the CSV. Claims checked only at search-result level are marked *(unverified)*.
 
 ## 1. The normative question comes before the empirical one

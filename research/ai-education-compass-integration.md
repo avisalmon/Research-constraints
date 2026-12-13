@@ -1,10 +1,12 @@
 # AI Education Compass — graduate profile integration
+
+> **Correction, 2026-12-13 (author decision).** The graduate target is the Compass's **User level (Level 1) only**, with the Compass's own Level-1 emphases: prompting / formulating questions and instructions; critical thinking (evaluating outputs, verifying, recognising errors and limits); ethics and responsible, safe use; future-oriented thinking (self-learning under uncertainty and change); keeping human values and judgement above the machine. The Compass addresses Level 1 to the whole population, so the target aligns with the Compass rather than extending it. Level 2 (Practical) is assigned by the Compass to professionals and is **not** part of the graduate profile. The author co-authored the Compass (disclosure retained). Everything below that sets a Levels 1–2 target, including the Hebrew blog insertion, is **superseded** and kept for the record only.
 Source GP06: מצפן למדיניות חינוך, הכשרה ויישום מושכל של בינה מלאכותית בישראל (July 2026), ai-education-compass.pdf. Source excerpts inspected; full bibliographic details and public URL pending. This is a policy proposal, not empirical evidence.
-## Normative decision by project author
+## Normative decision by project author (SUPERSEDED 2026-12-13: target is Level 1 only)
 Every desired school graduate should attain levels 1 and 2, adapted to educational stage without silently dropping practical competencies. This universal target is the project's proposal, not necessarily the compass's original population-specific prescription.
 Level 1 User: prompting, critical evaluation, safe ethical use, human judgment.
 Level 2 Practical: domain depth, systems thinking, cooperative dialogue, instructions, feedback, corrections, coding, APIs and system building.
-## Hebrew blog insertion
+## Hebrew blog insertion (SUPERSEDED 2026-12-13: do not use; describes Levels 1–2)
 אחד המאפיינים המרכזיים של דמות הבוגר בעידן הנוכחי הוא כשירות לעבודה עם בינה מלאכותית. בהתאם למצפן למדיניות חינוך, הכשרה ויישום מושכל של בינה מלאכותית בישראל, שאותו כתבנו, אנו שואפים לכך שבוגר מערכת החינוך יהיה כשיר בשתי הרמות הראשונות. ברמת המשתמש הוא יודע לשאול שאלות, לבחון תשובות ולהשתמש בכלים באופן יעיל, בטוח ואתי. ברמה המעשית הוא יודע לשלב בינה בתהליכי עבודה ויצירה, לקיים שיח שיתופי, להגדיר משימות, לתת משוב ולתקן, ולפתח פתרונות ומערכות, לרבות תכנות וחיבור ממשקים, מתוך עומק מקצועי וראייה מערכתית. הרציונל הוא הרחבת היכולת ללמוד, לחקור, ליצור וליזום, ולא החלפת הידע ושיקול הדעת האנושי.
 ## Research implications
 Compare GP06 against GP01–GP05 and other international frameworks; distinguish generic AI literacy from practical collaborative system building. Investigate developmental feasibility, assessment validity, equity, teacher development and constraints. Include in comparative chapter, paper, book and presentation. Blog insertion draft is not a published blog edit.

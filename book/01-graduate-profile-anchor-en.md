@@ -158,17 +158,17 @@ The profile proposed in this book has ten foundations. Nine come from the origin
 
 ### 10. Competence in working with AI
 
-**Meaning.** Not "prompting". The aim is a graduate who can direct, supervise, evaluate and collaborate with AI while retaining human judgement and responsibility. The book uses the framework of the Israeli AI Education Compass, a position paper that defines three levels: a *user level* for the whole population (critical, safe, ethical use, keeping the human above the machine); a *practical level* at which AI serves as an assistant amplifying expertise, with deep professional understanding, systems thinking, cooperative dialogue with tools and building systems; and a *depth level* for those who build AI [S03].
+**Meaning.** Not only "prompting". The book uses the framework of the Israeli AI Education Compass, a position paper that defines three levels: a *user level* (Level 1) for the whole population, of all ages; a *practical level* (Level 2) for skilled professionals who use AI as an assistant that amplifies their expertise, including building systems and programming; and a *depth level* (Level 3) for those who build AI [S03]. The graduate target of this book is the Compass's **user level**, which the Compass itself addresses to the whole population, with the five emphases the Compass gives that level: (1) asking questions and formulating instructions (prompting); (2) critical thinking: evaluating outputs, verifying them, and recognising errors and limits; (3) ethics and responsible, safe use; (4) future-oriented thinking: learning on one's own under uncertainty and change; and (5) keeping human values and human judgement above the machine.
 
-**An important distinction.** The Compass assigns its practical level to *professionals*, not to school graduates. The proposal that every school graduate should reach Levels 1 and 2 is the author's normative extension in this book, not the Compass's claim. What a developmentally appropriate "Level 2 for school" looks like is an open design task. (Disclosure: the author of this book is a co-author of the Compass.)
+**An important distinction.** The Compass's practical level is meant for professionals and is not part of the graduate profile. Some interested students may meet it through projects, challenges or an equipment library, as optional enrichment, never as a requirement. (Disclosure: the author of this book is a co-author of the Compass.)
 
 **Why now.** This is the only foundation that is new to this era. It also depends on all the others: evaluating AI output requires knowledge (9), doubt (3) and problem framing (6).
 
-**In the STEM classroom.** A task in which students receive a flawed AI-generated solution and must find and explain the flaw. A project in which students specify, test and document an AI-assisted tool, then explain where they overrode it and why.
+**In the STEM classroom.** A task in which students receive a flawed AI-generated solution and must find and explain the flaw. A lab report in which students state the question they asked the AI and how they refined it, check its answer against their own measurements, declare how they used it, and explain where they overrode it and why.
 
 **What it is not.** It is not tool familiarity, and exposure alone does not build it. It is also not a stand-alone course detached from subject learning.
 
-> **What the research says (and doesn't).** International frameworks broadly support something like Level 1 for everyone. UNESCO's student framework sets out progression levels (Understand, Apply, Create) for countries to adapt, without stating that every student must reach the highest (Miao et al., 2024) [AI02]. Universal Level 2 is therefore more ambitious than UNESCO's framing, and there is no direct evidence yet that every student can attain it. Design matters enormously: a carefully scaffolded AI physics tutor produced large short-term gains in one university trial (Kestin et al., 2025) [AI09], while unrestricted access harmed independent performance in another setting (Bastani et al., 2025) [AI01]. We therefore propose a stage-adapted sequence: knowledge first, then supervised collaboration with AI, then independent AI-augmented design. This sequence is a hypothesis to be tested.
+> **What the research says (and doesn't).** International frameworks broadly support AI literacy, something like the Compass's user level, for everyone. UNESCO's student framework sets out progression levels (Understand, Apply, Create) for countries to adapt, without stating that every student must reach the highest (Miao et al., 2024) [AI02]. The open questions concern implementation: the risk of cognitive offloading, teacher capacity, and how to assess critical use validly. Design matters enormously: a carefully scaffolded AI physics tutor produced large short-term gains in one university trial (Kestin et al., 2025) [AI09], while unrestricted access harmed independent performance in another setting (Bastani et al., 2025) [AI01]. We therefore propose a stage-adapted sequence: knowledge first, then supervised use of AI on tasks students can check, then independent, responsible use in open projects. This sequence is a hypothesis to be tested.
 
 ## An anchor, not a checklist
 
@@ -215,7 +215,7 @@ We offer three answers.
 - Biesta's three purposes (qualification, socialisation, subjectification) show that a graduate profile spans all three, and that they pull against one another.
 - Disciplinary knowledge stays central. Early evidence suggests that judging AI output depends on domain knowledge, and that assisted performance can mask a lack of learning.
 - The ten foundations are well argued, but the evidence that schools can reliably *develop* most of them is limited. We say so foundation by foundation.
-- Universal AI competence at Compass Levels 1–2 is the author's normative extension of the Compass, not its claim, and a hypothesis to be tested in stage-appropriate form.
+- The graduate target for AI competence is the Compass's user level (Level 1), which the Compass itself addresses to the whole population, with its five emphases. The practical level belongs to professionals and is at most optional enrichment at school.
 - The profile is an anchor for decisions, not a checklist for coverage. A profile that becomes paperwork changes nothing.
 - Whose profile it is matters. Communities should define and own it through a deliberate, inclusive process.
 
@@ -224,7 +224,7 @@ We offer three answers.
 1. Think of a graduate of your school whom you are proud of. Which of the ten foundations does that person embody? Which are missing from the list?
 2. Where in your own teaching or policy work does the question "what to teach" crowd out "what kind of person"? What would change if you asked the second question first?
 3. Which foundation would be hardest to develop in your context, and why? Is the obstacle knowledge, time, assessment or belief?
-4. The book proposes that every graduate should reach Compass Level 2. Is that realistic for all students? What would a school-stage version of Level 2 look like in your subject?
+4. Which of the five emphases of the Compass's user level is hardest to develop in your subject, and what would it look like in a lesson?
 5. How would you know if your school's graduate profile had become a checklist? What signs would you look for?
 6. Who should be in the room when a community defines its graduate profile? Who is usually missing?
 
