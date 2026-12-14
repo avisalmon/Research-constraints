@@ -4,7 +4,7 @@
 
 ## Introduction
 
-Over the past few weeks I have had the privilege of working with, and talking at length to, the leads of the STEM tracks at Israel's Ministry of Education. I was deeply impressed by how well they understand the need for change, by their genuine desire to lead it, by their professional ability and by their commitment to students' futures. Those meetings strengthened my sense that the education system is full of wonderful people who understand the challenges AI brings, and who have both the will and the ability to meet them.
+Over the past few weeks I have had the privilege of working with, and talking at length to, the leads of the STEM tracks at Israel's Ministry of Education. I was deeply impressed by how well they understand the need for change, by their genuine desire to lead it, by their professional ability and by their commitment to students' futures. Those meetings once again strengthened my sense that the education system is full of wonderful people who understand the challenges AI brings, and who have both the will and the ability to meet them.
 
 Much of what follows grew out of that shared conversation: the questions we raised, the insights we arrived at, and the ideas that kept developing after we met.
 
