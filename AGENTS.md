@@ -34,3 +34,15 @@ Maintain synchronized Hebrew and English substantive outputs. The graduate profi
 - `scripts/citations.py` turns every in-text citation into a link to its source: claim IDs such as `[A05; T03]` (URL/DOI from `research/evidence_matrix.csv`, `research/comparison-evidence.md` and the research notes) and author-year citations such as `(Guskey, 2002)` or `Bastani et al. (2025)` (matched to the reference lists of the paper, book chapters and blog; DOI/URL, else the entry's claim ID, else a Google Scholar search). S01 (the unpublished original blog) is never linked.
 - The site generator applies it automatically. Google Docs editing copies must be exported with `python3 scripts/export_docx.py OUT_DIR [files]` (linkify + pandoc), never with plain pandoc, so the Docs keep clickable source links.
 - When a Doc is regenerated as a new file, update `editing/gdocs.json` and the link in the index Doc in place (keep the index Doc's ID), and move the superseded Doc into the Drive subfolder "גרסה קודמת – ללא קישורים (לא לערוך)".
+
+### Hourly sync from Google Docs (the author edits only in the Docs)
+
+An hourly scheduled task runs this procedure. Run it the same way by hand when the author says "ערכתי/עברתי על X".
+
+1. In Drive, list files in the editing folder (`editing/gdocs.json` → `folder`) with `modifiedTime > synced_at`. Nothing newer → stop, report nothing.
+2. For each changed Doc: `read_doc` (saved JSON), then `python3 scripts/gdocs_diff.py DOC.json <repo path>`. It compares the Doc with the .docx that `export_docx.py` makes from the current Markdown, paragraph by paragraph and token by token (every comma, dash and word), and lists pending suggestions. Also read comments with Drive `read_file_content(includeComments: true)`.
+3. Apply each detected text change to that Markdown file exactly. Mirror it in the other language file and in every other deliverable that carries the same sentence or claim (blog, paper, book chapters, HE and EN). Search with grep; do not paraphrase beyond what the change requires.
+4. Comments and suggestions are not edits: apply a comment only when it is an unambiguous instruction; otherwise list it for the author with a question. Never accept a suggestion on the author's behalf.
+5. For a mirrored change, update the other-language Doc in place (Docs `replaceAllText` on the exact old sentence), so the Docs never drift from the repo.
+6. Rebuild (`python3 scripts/build_site.py`), set `synced_at` in `editing/gdocs.json` to the newest Doc `modifiedTime` processed, commit, `git pull --rebase`, push, check the Pages run.
+7. Re-run `gdocs_diff.py` on each processed Doc; it must report 0 changes. Report to the author in Hebrew: per Doc, each change before → after, what was mirrored where, and any open comment.
