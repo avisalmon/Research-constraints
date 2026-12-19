@@ -142,7 +142,7 @@ Armony ו־Hazzan (2026; מהדורה אנגלית 2024) מציעים מסגרת
 
 ### 6.3 מאילוצים לתשומות תכנון
 
-להתייחס לאילוצים כאל תשומות תכנון פירושו שכל יוזמה מציינת אילו אילוצים היא עוקפת, בתוך אילו אילוצים היא פועלת ואילו אילוצים יהיה עליה לשנות, ושאילוצים הדורשים הרשאה פורמלית (למשל הכרה בפרויקטים של תלמידים במסגרת הבגרות) מופנים אל הגורם המוסמך לגביהם, במקום לעקוף אותם בשקט. הרעיון שאילוצים יכולים להיות פוריים אינו חדש: מצפן ההוראה של ה־OECD (OECD Teaching Compass) כולל, כחלק מפעלנות המורים, תגובות יצירתיות לנוקשות מוסדית (OECD, 2025, p. 18) [R06, OR01], ומסורת מעבדת השינוי (Change Laboratory) רואה בסתירות בתוך מערכות פעילות מנועים לשינוי (Change Laboratory application, 2020) [OR14]. מה שהמסגרת מוסיפה הוא כלל לשימוש באילוצים לצורך בחירת יוזמות (סעיף 7.2).
+להתייחס לאילוצים כאל תשומות תכנון פירושו שכל יוזמה מציינת אילו אילוצים היא עוקפת, בתוך אילו אילוצים היא פועלת ואילו אילוצים יהיה עליה לשנות, ושאילוצים הדורשים הרשאה פורמלית (למשל הכרה בפרויקטים של תלמידים במסגרת הבגרות) מופנים אל הגורם המוסמך לגביהם, במקום לעקוף אותם בשקט. הרעיון שאילוצים יכולים להיות פוריים אינו חדש: מצפן ההוראה של ה־OECD (OECD Teaching Compass) כולל, כחלק מפעלנות המורים, תגובות יצירתיות לנוקשות מוסדית (OECD, 2025, p. 18) [R06, OR01], ומסורת מעבדת השינוי (Change Laboratory) רואה בסתירות בתוך מערכות פעילות מנועים לשינוי (Augustsson, 2021) [OR14]. מה שהמסגרת מוסיפה הוא כלל לשימוש באילוצים לצורך בחירת יוזמות (סעיף 7.2).
 
 ## 7. המסגרת המוצעת
 
@@ -315,35 +315,35 @@ Armony, Y., & Hazzan, O. (2026). *הבלתי נמנעות של בינה מלאכ
 
 Au, W. (2007). High-stakes testing and curricular control: A qualitative metasynthesis. *Educational Researcher, 36*(5), 258–267. https://doi.org/10.3102/0013189X07306523
 
-Bastani, H., et al. (2025). Generative AI without guardrails can harm learning: Evidence from high school mathematics. *Proceedings of the National Academy of Sciences*. https://doi.org/10.1073/pnas.2422633122 [verify: full author list, title, volume, issue]
+Augustsson, D. (2021). Expansive learning in a change laboratory intervention for teachers. *Journal of Educational Change, 22*(4), 475–499. https://doi.org/10.1007/s10833-020-09404-0 [verify: full text not read]
+
+Bastani, H., Bastani, O., Sungu, A., Ge, H., Kabakcı, Ö., & Mariman, R. (2025). Generative AI without guardrails can harm learning: Evidence from high school mathematics. *Proceedings of the National Academy of Sciences, 122*(26), e2422633122. https://doi.org/10.1073/pnas.2422633122
 
 Battelle for Kids. (n.d.). *Portrait of a graduate*. https://www.battelleforkids.org/portrait-of-a-graduate/
 
 Bennett, R. E. (2011). Formative assessment: A critical review. *Assessment in Education: Principles, Policy & Practice, 18*(1), 5–25. https://doi.org/10.1080/0969594X.2010.513678
 
-Biesta, G. (2009). Good education in an age of measurement: On the need to reconnect with the question of purpose in education. *Educational Assessment, Evaluation and Accountability, 21*(1), 33–46. https://doi.org/10.1007/s11092-008-9064-9 [verify: subtitle, pages]
+Biesta, G. (2009). Good education in an age of measurement: On the need to reconnect with the question of purpose in education. *Educational Assessment, Evaluation and Accountability, 21*(1), 33–46. https://doi.org/10.1007/s11092-008-9064-9
 
-Biggs, J. (1996). Enhancing teaching through constructive alignment. *Higher Education, 32*, 347–364. https://doi.org/10.1007/BF00138871 [verify: title]
+Biggs, J. (1996). Enhancing teaching through constructive alignment. *Higher Education, 32*(3), 347–364. https://doi.org/10.1007/BF00138871
 
 Black, P., & Wiliam, D. (1998). Assessment and classroom learning. *Assessment in Education: Principles, Policy & Practice, 5*(1), 7–74. https://doi.org/10.1080/0969595980050102
 
 Blass, N. (2014). *Bagrut exams: Issues and recommendations for reform* (Policy Paper 2014.02). Taub Center for Social Policy Studies in Israel. https://www.taubcenter.org.il/wp-content/uploads/2020/12/bagrutexamsissuesandrecommendationsforreform.pdf
 
-Borman, G. D., Hewes, G. M., Overman, L. T., & Brown, S. (2003). Comprehensive school reform and achievement: A meta-analysis. *Review of Educational Research, 73*(2), 125–230. https://doi.org/10.3102/00346543073002125 [verify: title]
+Borman, G. D., Hewes, G. M., Overman, L. T., & Brown, S. (2003). Comprehensive school reform and achievement: A meta-analysis. *Review of Educational Research, 73*(2), 125–230. https://doi.org/10.3102/00346543073002125
 
 Bryk, A. S., Gomez, L. M., Grunow, A., & LeMahieu, P. G. (2015). *Learning to improve: How America's schools can get better at getting better*. Harvard Education Press. [verify]
 
 Campbell, D. T. (1979). Assessing the impact of planned social change. *Evaluation and Program Planning, 2*(1), 67–90. https://doi.org/10.1016/0149-7189(79)90048-X
 
-Change Laboratory application in schools. (2020). *Journal of Educational Change*. https://link.springer.com/article/10.1007/s10833-020-09404-0 [verify: authors and title not yet recorded; content from prior knowledge]
-
 Clarke, D., & Hollingsworth, H. (2002). Elaborating a model of teacher professional growth. *Teaching and Teacher Education, 18*(8), 947–967. https://doi.org/10.1016/S0742-051X(02)00053-7
 
-Coburn, C. E. (2003). Rethinking scale: Moving beyond numbers to deep and lasting change. *Educational Researcher, 32*(6), 3–12. https://doi.org/10.3102/0013189X032006003 [verify: title]
+Coburn, C. E. (2003). Rethinking scale: Moving beyond numbers to deep and lasting change. *Educational Researcher, 32*(6), 3–12. https://doi.org/10.3102/0013189X032006003
 
-Coburn, C. E., & Penuel, W. R. (2016). Research–practice partnerships in education: Outcomes, dynamics, and open questions. *Educational Researcher, 45*(1), 48–54. https://doi.org/10.3102/0013189X16631750 [verify: title]
+Coburn, C. E., & Penuel, W. R. (2016). Research–practice partnerships in education: Outcomes, dynamics, and open questions. *Educational Researcher, 45*(1), 48–54. https://doi.org/10.3102/0013189X16631750
 
-Cohen, D. K. (1990). A revolution in one classroom: The case of Mrs. Oublier. *Educational Evaluation and Policy Analysis, 12*(3), 311–329. [verify: DOI not confirmed]
+Cohen, D. K. (1990). A revolution in one classroom: The case of Mrs. Oublier. *Educational Evaluation and Policy Analysis, 12*(3), 311–329. https://doi.org/10.3102/01623737012003311
 
 Cohen, D. K., & Hill, H. C. (2000). Instructional policy and classroom performance: The mathematics reform in California. *Teachers College Record, 102*(2), 294–343. https://doi.org/10.1111/0161-4681.00057 [verify]
 
@@ -351,7 +351,7 @@ Credé, M., Tynan, M. C., & Harms, P. D. (2017). Much ado about grit: A meta-ana
 
 Dee, T. S., & Jacob, B. (2011). The impact of No Child Left Behind on student achievement. *Journal of Policy Analysis and Management, 30*(3), 418–446. https://doi.org/10.1002/pam.20586
 
-Dell'Acqua, F., McFowland, E., III, Mollick, E., Lifshitz, H., Kellogg, K. C., Rajendran, S., Krayer, L., Candelon, F., & Lakhani, K. R. (2026). [Field experiment on generative AI and knowledge-worker productivity and quality]. *Organization Science, 37*(2). https://doi.org/10.1287/orsc.2025.21838 [verify: title, pages]
+Dell'Acqua, F., McFowland, E., III, Mollick, E., Lifshitz, H., Kellogg, K. C., Rajendran, S., Krayer, L., Candelon, F., & Lakhani, K. R. (2026). Navigating the jagged technological frontier: Field experimental evidence of the effects of artificial intelligence on knowledge worker productivity and quality. *Organization Science, 37*(2), 403–423. https://doi.org/10.1287/orsc.2025.21838
 
 Delors, J., et al. (1996). *Learning: The treasure within*. UNESCO. https://www.unesco.org/en/futures-education/vision [verify: report not opened]
 
@@ -359,15 +359,15 @@ Deming, D. J., Cohodes, S., Jennings, J., & Jencks, C. (2016). School accountabi
 
 Deng, Z., Gopinathan, S., & Lee, C. K.-E. (n.d.). The Singapore curriculum: Convergence, divergence, issues and challenges [Author accepted manuscript]. UCL Discovery. https://discovery.ucl.ac.uk/10143898/ [verify: book title, year]
 
-DiMaggio, P. J., & Powell, W. W. (1983). The iron cage revisited: Institutional isomorphism and collective rationality in organizational fields. *American Sociological Review, 48*(2), 147–160. https://doi.org/10.2307/2095101 [verify: title]
+DiMaggio, P. J., & Powell, W. W. (1983). The iron cage revisited: Institutional isomorphism and collective rationality in organizational fields. *American Sociological Review, 48*(2), 147–160. https://doi.org/10.2307/2095101
 
-Duckworth, A. L., & Yeager, D. S. (2015). Measurement matters: Assessing personal qualities other than cognitive ability for educational purposes. *Educational Researcher, 44*(4), 237–251. https://doi.org/10.3102/0013189X15584327 [verify: subtitle]
+Duckworth, A. L., & Yeager, D. S. (2015). Measurement matters: Assessing personal qualities other than cognitive ability for educational purposes. *Educational Researcher, 44*(4), 237–251. https://doi.org/10.3102/0013189X15584327
 
-Elmore, R. F. (1996). Getting to scale with good educational practice. *Harvard Educational Review, 66*(1), 1–26. https://doi.org/10.17763/haer.66.1.g73266758j348t33 [verify]
+Elmore, R. F. (1996). Getting to scale with good educational practice. *Harvard Educational Review, 66*(1), 1–27. https://doi.org/10.17763/haer.66.1.g73266758j348t33 [verify]
 
 European Commission & OECD. (2026). *Empowering learners for the age of AI: An AI literacy framework for primary and secondary education*. OECD Publishing. https://doi.org/10.1787/65cd27d4-en [verify: content]
 
-Fan, Y., Tang, L., Le, H., et al. (2025). Beware of metacognitive laziness: Effects of generative artificial intelligence on learning motivation, processes, and performance. *British Journal of Educational Technology*. https://doi.org/10.1111/bjet.13544 [verify: full author list, volume]
+Fan, Y., Tang, L., Le, H., Shen, K., Tan, S., Zhao, Y., Shen, Y., Li, X., & Gašević, D. (2025). Beware of metacognitive laziness: Effects of generative artificial intelligence on learning motivation, processes, and performance. *British Journal of Educational Technology, 56*(2), 489–530. https://doi.org/10.1111/bjet.13544
 
 Fullan, M., Quinn, J., & McEachen, J. (2018). *Deep learning: Engage the world, change the world*. Corwin. https://www.sagepub.com/books/Book255374 [verify]
 
@@ -379,7 +379,7 @@ Goodhart, C. A. E. (1984). Problems of monetary management: The U.K. experience.
 
 Guskey, T. R. (2002). Professional development and teacher change. *Teachers and Teaching, 8*(3), 381–391. https://doi.org/10.1080/135406002100000512
 
-Hannan, M., Russell, J. L., Takahashi, S., & Park, S. (2015). Using improvement science to better support beginning teachers: The case of the Building a Teaching Effectiveness Network. *Journal of Teacher Education, 66*(5), 494–508. https://doi.org/10.1177/0022487115602126 [verify: title]
+Hannan, M., Russell, J. L., Takahashi, S., & Park, S. (2015). Using improvement science to better support beginning teachers: The case of the Building a Teaching Effectiveness Network. *Journal of Teacher Education, 66*(5), 494–508. https://doi.org/10.1177/0022487115602126
 
 Huang, F., et al. (n.d.). Beyond pilotitis: Taking digital health interventions to the national level in China and Uganda. *Globalization and Health*. https://www.ids.ac.uk/publications/beyond-pilotitis-taking-digital-health-interventions-to-the-national-level-in-china-and-uganda [verify: authors, year]
 
@@ -393,7 +393,7 @@ Kane, M. T. (2013). Validating the interpretations and uses of test scores. *Jou
 
 Kennedy, M. M. (2016). How does professional development improve teaching? *Review of Educational Research, 86*(4), 945–980. https://doi.org/10.3102/0034654315626800
 
-Kestin, G., Miller, K., Klales, A., Milbourne, T., & Ponti, G. (2025). AI tutoring outperforms in-class active learning: An RCT introducing a novel research-based design in an authentic educational setting. *Scientific Reports, 15*, 17458. https://doi.org/10.1038/s41598-025-97652-6 [verify: title]
+Kestin, G., Miller, K., Klales, A., Milbourne, T., & Ponti, G. (2025). AI tutoring outperforms in-class active learning: An RCT introducing a novel research-based design in an authentic educational setting. *Scientific Reports, 15*, 17458. https://doi.org/10.1038/s41598-025-97652-6
 
 Kingston, N., & Nash, B. (2011). Formative assessment: A meta-analysis and a call for research. *Educational Measurement: Issues and Practice, 30*(4), 28–37. https://doi.org/10.1111/j.1745-3992.2011.00220.x [verify]
 
@@ -401,11 +401,11 @@ Koretz, D. (2017). *The testing charade: Pretending to make schools better*. Uni
 
 Koretz, D., Stecher, B., Klein, S., & McCaffrey, D. (1994). The Vermont portfolio assessment program: Findings and implications. *Educational Measurement: Issues and Practice, 13*(3), 5–16. https://doi.org/10.1111/j.1745-3992.1994.tb00443.x [verify]
 
-Kraft, M. A., Blazar, D., & Hogan, D. (2018). The effect of teacher coaching on instruction and achievement: A meta-analysis of the causal evidence. *Review of Educational Research, 88*(4), 547–588. https://doi.org/10.3102/0034654318759268 [verify: title]
+Kraft, M. A., Blazar, D., & Hogan, D. (2018). The effect of teacher coaching on instruction and achievement: A meta-analysis of the causal evidence. *Review of Educational Research, 88*(4), 547–588. https://doi.org/10.3102/0034654318759268
 
-Lee, H.-P., Sarkar, A., Tankelevitch, L., Drosos, I., Rintel, S., Banks, R., & Wilson, N. (2025). The impact of generative AI on critical thinking: Self-reported reductions in cognitive effort and confidence effects from a survey of knowledge workers. In *Proceedings of the 2025 CHI Conference on Human Factors in Computing Systems*. ACM. https://doi.org/10.1145/3706598.3713778 [verify: title]
+Lee, H.-P., Sarkar, A., Tankelevitch, L., Drosos, I., Rintel, S., Banks, R., & Wilson, N. (2025). The impact of generative AI on critical thinking: Self-reported reductions in cognitive effort and confidence effects from a survey of knowledge workers. In *Proceedings of the 2025 CHI Conference on Human Factors in Computing Systems*. ACM. https://doi.org/10.1145/3706598.3713778
 
-Lewis, C., & Perry, R. (2017). Lesson study to scale up research-based knowledge: A randomized, controlled trial of fractions learning. *Journal for Research in Mathematics Education, 48*(3), 261–299. https://doi.org/10.5951/jresematheduc.48.3.0261 [verify: subtitle]
+Lewis, C., & Perry, R. (2017). Lesson study to scale up research-based knowledge: A randomized, controlled trial of fractions learning. *Journal for Research in Mathematics Education, 48*(3), 261–299. https://doi.org/10.5951/jresematheduc.48.3.0261
 
 Lodge, J. M., Howard, S., Bearman, M., Dawson, P., & Associates. (2023). *Assessment reform for the age of artificial intelligence*. Tertiary Education Quality and Standards Agency. https://www.teqsa.gov.au/sites/default/files/2023-09/assessment-reform-age-artificial-intelligence-discussion-paper.pdf
 
@@ -419,9 +419,9 @@ McTighe, J., & Wiggins, G. (2012). *Understanding by design framework* [White pa
 
 Mehta, J., & Fine, S. (2019). *In search of deeper learning*. Harvard University Press. See also https://www.gse.harvard.edu/ideas/ed-magazine/17/01/why-periphery-often-more-powerful-core [verify: book not read; subtitle]
 
-Messick, S. (1995). Validity of psychological assessment: Validation of inferences from persons' responses and performances as scientific inquiry into score meaning. *American Psychologist, 50*(9), 741–749. https://doi.org/10.1037/0003-066X.50.9.741 [verify: subtitle]
+Messick, S. (1995). Validity of psychological assessment: Validation of inferences from persons' responses and performances as scientific inquiry into score meaning. *American Psychologist, 50*(9), 741–749. https://doi.org/10.1037/0003-066X.50.9.741
 
-Meyer, J. W., & Rowan, B. (1977). Institutionalized organizations: Formal structure as myth and ceremony. *American Journal of Sociology, 83*(2), 340–363. https://doi.org/10.1086/226550 [verify: title]
+Meyer, J. W., & Rowan, B. (1977). Institutionalized organizations: Formal structure as myth and ceremony. *American Journal of Sociology, 83*(2), 340–363. https://doi.org/10.1086/226550
 
 Miao, F., Shiohira, K., & Lao, N. (2024). *AI competency framework for students*. UNESCO. https://doi.org/10.54675/JKJB9835
 
@@ -435,7 +435,7 @@ OECD. (2025). *OECD Teaching Compass* (OECD Education Policy Perspectives No. 12
 
 Pajares, M. F. (1992). Teachers' beliefs and educational research: Cleaning up a messy construct. *Review of Educational Research, 62*(3), 307–332. https://doi.org/10.3102/00346543062003307
 
-Penuel, W. R., Fishman, B. J., Cheng, B. H., & Sabelli, N. (2011). Organizing research and development at the intersection of learning, implementation, and design. *Educational Researcher, 40*(7), 331–337. https://doi.org/10.3102/0013189X11421826 [verify: title]
+Penuel, W. R., Fishman, B. J., Cheng, B. H., & Sabelli, N. (2011). Organizing research and development at the intersection of learning, implementation, and design. *Educational Researcher, 40*(7), 331–337. https://doi.org/10.3102/0013189X11421826
 
 Priestley, M., Biesta, G., & Robinson, S. (2015). *Teacher agency: An ecological approach*. Bloomsbury Academic. https://doi.org/10.5040/9781474219426
 
@@ -447,16 +447,16 @@ Salmon, A. (2026). *חינוך STEM בעידן הבינה המלאכותית: ה
 
 Sims, S., & Fletcher-Wood, H. (2021). Identifying the characteristics of effective teacher professional development: A critical review. *School Effectiveness and School Improvement, 32*(1), 47–63. https://doi.org/10.1080/09243453.2020.1772841 [verify]
 
-Spillane, J. P., Reiser, B. J., & Reimer, T. (2002). Policy implementation and cognition: Reframing and refocusing implementation research. *Review of Educational Research, 72*(3), 387–431. https://doi.org/10.3102/00346543072003387 [verify: title]
+Spillane, J. P., Reiser, B. J., & Reimer, T. (2002). Policy implementation and cognition: Reframing and refocusing implementation research. *Review of Educational Research, 72*(3), 387–431. https://doi.org/10.3102/00346543072003387
 
 Stanford, L. (2023, December 11). More states are creating a "portrait of a graduate." Here's why. *Education Week*. https://www.edweek.org/policy-politics/more-states-are-creating-a-portrait-of-a-graduate-heres-why/2023/12
 
 Strathern, M. (1997). "Improving ratings": Audit in the British university system. *European Review, 5*(3), 305–321. https://doi.org/10.1002/(SICI)1234-981X(199707)5:3<305::AID-EURO184>3.0.CO;2-4
 
-Touretzky, D., Gardner-McCune, C., Martin, F., & Seehorn, D. (2019). Envisioning AI for K-12: What should every child know about AI? *Proceedings of the AAAI Conference on Artificial Intelligence, 33*(1). https://doi.org/10.1609/aaai.v33i01.33019795 [verify: subtitle, pages]
+Touretzky, D., Gardner-McCune, C., Martin, F., & Seehorn, D. (2019). Envisioning AI for K-12: What should every child know about AI? *Proceedings of the AAAI Conference on Artificial Intelligence, 33*(1), 9795–9799. https://doi.org/10.1609/aaai.v33i01.33019795
 
 Tyack, D., & Cuban, L. (1995). *Tinkering toward utopia: A century of public school reform*. Harvard University Press. [verify]
 
-West, M. R., Kraft, M. A., Finn, A. S., Martin, R. E., Duckworth, A. L., Gabrieli, C. F. O., & Gabrieli, J. D. E. (2016). Promise and paradox: Measuring students' non-cognitive skills and the impact of schooling. *Educational Evaluation and Policy Analysis, 38*(1), 148–170. https://doi.org/10.3102/0162373715597298 [verify: subtitle]
+West, M. R., Kraft, M. A., Finn, A. S., Martin, R. E., Duckworth, A. L., Gabrieli, C. F. O., & Gabrieli, J. D. E. (2016). Promise and paradox: Measuring students' non-cognitive skills and the impact of schooling. *Educational Evaluation and Policy Analysis, 38*(1), 148–170. https://doi.org/10.3102/0162373715597298
 
 Wiggins, G. (1990). The case for authentic assessment. *Practical Assessment, Research, and Evaluation, 2*(2). https://openpublishing.library.umass.edu/pare/article/id/1292 [verify]

@@ -197,7 +197,7 @@
 - Duckworth & Yeager (2015). Measurement matters. *Educational Researcher, 44*(4), 237–251. https://doi.org/10.3102/0013189X15584327 [A18]
 - Education Endowment Foundation. [ניסוי Lesson Study, דוח הערכה בערך 2017; טרם אומת]. [T21]
 - Education Review Office (2019). *The Key Competencies*. [GP03]
-- Engeström ועמיתיו. [מעבדת השינוי ולמידה מתרחבת בבתי ספר]. https://link.springer.com/article/10.1007/s10833-020-09404-0 [OR14]
+- Augustsson, D. (2021). Expansive learning in a change laboratory intervention for teachers. *Journal of Educational Change, 22*(4), 475–499. https://doi.org/10.1007/s10833-020-09404-0 [OR14]
 - Finnish National Agency for Education (2014). *Perusopetuksen opetussuunnitelman perusteet 2014*; Eurydice. [GP17, GP18]
 - [Curriculum and teacher education reforms in Finland…] (2020). In *Audacious Education Purposes*, Springer, pp. 65–80. [GP19]
 - Guskey (2002). Professional development and teacher change. *Teachers and Teaching, 8*(3), 381–391. https://doi.org/10.1080/135406002100000512 [T01]

@@ -192,7 +192,7 @@ There is one more reason to insist on the distinction. Armony and Hazzan show th
 - Deng, Gopinathan & Lee. The Singapore curriculum: Convergence, divergence, issues and challenges [author accepted manuscript]. [GP15]
 - Duckworth & Yeager (2015). Measurement matters. *Educational Researcher, 44*(4), 237–251. https://doi.org/10.3102/0013189X15584327 [A18]
 - Education Review Office (2019). *The Key Competencies: Realising the Potential of the New Zealand Curriculum*. [GP03]
-- Engeström and colleagues. [Change Laboratory and expansive learning in schools]. https://link.springer.com/article/10.1007/s10833-020-09404-0 [OR14]
+- Augustsson, D. (2021). Expansive learning in a change laboratory intervention for teachers. *Journal of Educational Change, 22*(4), 475–499. https://doi.org/10.1007/s10833-020-09404-0 [OR14]
 - Finnish National Agency for Education (2014). *Perusopetuksen opetussuunnitelman perusteet 2014*; Eurydice, Finland: Teaching and learning in single structure education. [GP17, GP18]
 - [Curriculum and teacher education reforms in Finland that support the development of competences for the twenty-first century] (2020). In *Audacious Education Purposes*, Springer, pp. 65–80. [GP19]
 - Guskey (2002). Professional development and teacher change. *Teachers and Teaching, 8*(3), 381–391. https://doi.org/10.1080/135406002100000512 [T01]

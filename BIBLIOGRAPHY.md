@@ -107,7 +107,7 @@ Generated from `research/evidence_matrix.csv` (master evidence matrix, 122 recor
 - **OR11** — Finnish National Agency for Education 2014 core curriculum. Not retrieved this session — _Not verified this session; needs source_
 - **OR12** — See IM24. <https://www.globes.co.il/news/article.aspx?did=1001234999> — _Secondary 2026-12-13_
 - **OR13** — MoE Experiments and Initiatives unit, Controlled-choice guide 2012 (p.12); Brookdale retrospective study on experiments and initiatives. <https://meyda.education.gov.il/files/Nisuyim/Hoveret%20Tadrich%20Minhelet%202012.pdf ; https://brookdale.jdc.org.il/en/publication/see-see-renew-disseminate-implement-educational-experiments-initiatives-israels-education-system-contribution-retrospective-method-learning-success/> — _Guide partially read 2026-12-13 (first 100k chars); Brookdale bibliographic only_
-- **OR14** — Engeström and colleagues; school applications e.g. Journal of Educational Change 2020. <https://link.springer.com/article/10.1007/s10833-020-09404-0> — _Bibliographic (URL via search); content from prior knowledge_
+- **OR14** — Engeström and colleagues; school application: Augustsson, D. (2021). Expansive learning in a change laboratory intervention for teachers. *Journal of Educational Change, 22*(4), 475–499. <https://doi.org/10.1007/s10833-020-09404-0> — _Bibliographic (Crossref metadata confirmed 2026-12-19); full text not read_
 - **OR15** — See IM03, IM21. <https://doi.org/10.3102/0013189X11421826> — _As IM03/IM21_
 - **OR16** — Guskey 2002; Clarke & Hollingsworth 2002. <https://doi.org/10.1080/135406002100000512 ; https://doi.org/10.1016/S0742-051X(02)00053-7> — _Prior project notes C03 (2026-12-12)_
 
