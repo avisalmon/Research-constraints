@@ -1,7 +1,7 @@
 {
   "_note": "Google Docs editing copies (private to the author). Repo Markdown is the source of truth. See AGENTS.md > Editing workflow.",
   "folder": "1Go6ZBQywjHXf96S_Kn6BEdEkLcZX6Cxh",
-  "synced_at": "2026-12-14T15:04:01Z",
+  "synced_at": "2026-12-19T08:43:52Z",
   "docs": {
     "blog/blog-he.md": "1EjZn_oVUhvulftycNYjAi5noj3Is1-lCMmaePePaYKg",
     "blog/blog-en.md": "1e9LOtDtWiQjpASwjbpE4PdcIvQ1_4dTD_Af7fyY0NCU",
@@ -28,7 +28,11 @@
     "book/09-pilot-to-system-he.md": "1h4RXinSEhSktmiSgP8q4pd-qELoOic2s9roLJQM3Y-0",
     "book/09-pilot-to-system-en.md": "1kiqCIr9uDdRfMhNgrO0fbt3Geqo-hYttnNEuSUFwKpA",
     "book/10-risks-and-research-agenda-he.md": "1Ik8WnTpw-RPZ_PpXXVtyZWHJ7XkEV2TmzHKO9lRFEAU",
-    "book/10-risks-and-research-agenda-en.md": "1yJ6W5bWFJKARuA3kWkQbQOCbtLi5QWpsALeSseqAf1I"
+    "book/10-risks-and-research-agenda-en.md": "1yJ6W5bWFJKARuA3kWkQbQOCbtLi5QWpsALeSseqAf1I",
+    "book/00-preface-he.md": "1BE7XD2tJzQFQYfRDCocsb8vzxMAKLsuyhU_EC74Nud4",
+    "book/00-preface-en.md": "11gkxhRmHituEYV6sSteYExKFzWE9NON2TZ673ece_oE",
+    "book/11-appendices-he.md": "14wHZEMzu1McfdyiaoWDpBD3Cksu1UHRNf05QcGwunnE",
+    "book/11-appendices-en.md": "1_3Bt65zWLvB_bUs2JlKZJgnlngMUR7Nblf8dQfENtX8"
   },
   "index_doc": "1GO0E27kclFMOYDwiAXpoOpk3XPmCyGK0rBafohx7HE4",
   "note_citations": "Docs regenerated with scripts/export_docx.py: every in-text citation links to its source."

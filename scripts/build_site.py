@@ -76,10 +76,10 @@ T = {  # UI strings
 }
 
 BOOK_ORDER = [  # reading order of book chapters (pair keys without -he/-en)
-    "book/00-outline", "book/01-graduate-profile-anchor", "book/02-five-constraints",
+    "book/00-outline", "book/00-preface", "book/01-graduate-profile-anchor", "book/02-five-constraints",
     "book/03-assessing-what-matters", "book/04-teachers-learn", "book/05-evolution-not-revolution",
     "book/06-ten-initiatives", "book/07-working-with-ai", "book/graduate-profile-comparison",
-    "book/08-graduate-profile-comparison", "book/09-pilot-to-system", "book/10-risks-and-research-agenda",
+    "book/08-graduate-profile-comparison", "book/09-pilot-to-system", "book/10-risks-and-research-agenda", "book/11-appendices",
 ]
 
 THESIS_HE = ("דמות הבוגר קובעת את הכיוון. האילוצים המוסדיים מעצבים את הדרך. "

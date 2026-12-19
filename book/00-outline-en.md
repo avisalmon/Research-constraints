@@ -10,7 +10,7 @@ The book grows out of a blog essay by Avi Salmon, "STEM education in the age of 
 
 ## Preface: Why begin today
 
-**Status: planned.**
+**Status: drafted.**
 Where the ideas came from: conversations with STEM leaders in the Ministry of Education, and the optimism they produced. The difference between the big questions (curriculum reform, restructuring, the redefinition of the teacher's role) and the narrower question this book asks: what can be done now, inside the existing system, with existing teachers and existing hours? How to read the book: the labels for evidence, theory, normative proposal and hypothesis, and a disclosure that the author co-wrote the AI Education Compass discussed in Chapter 7.
 
 ---
@@ -70,13 +70,13 @@ What could go wrong, and what would show the book is wrong? The chapter collects
 ## Appendices
 
 ### Appendix A. Evidence matrix
-**Status: planned (source data exist in `research/`).**
+**Status: drafted (generated from `research/evidence_matrix.csv`).**
 A reader-friendly version of the project's evidence files, with claim IDs, source, design, context, strength, limitations and counterevidence, and a verification status for each row. Rows marked "bibliographic only" or "secondary" are flagged as such.
 
 ### Appendix B. Initiative gate worksheet
-**Status: planned (seed in `book/initiative-gate.md`).**
+**Status: drafted.**
 A one-page worksheet for teachers and principals to run a proposed initiative through the four gates (graduate-profile rationale; legitimate curriculum and safety compliance; evidence plan; feasible workload and equitable access), with prompts for redesign when a gate fails.
 
 ### Appendix C. Glossary
-**Status: planned.**
+**Status: drafted.**
 Bilingual definitions of key terms: graduate profile, constraint, non-compensatory gate, decoupling, innovation island, depth/spread/sustainability/ownership, apprenticeship of observation, teacher agency, Compass levels, non-inferiority margin, and others.

@@ -8,7 +8,7 @@ _Last updated: 2026-12-13 (Claude Code session). Earlier status entries are pres
 |---|---|---|
 | A. Blog / בלוג | `blog/blog-he.md`, `blog/blog-en.md` | **Complete draft for author approval.** Based on the verified original (2026-12-11): nine original foundations + AI competence (10th), five constraints, ten recommendations (10th open to teachers), evolutionary strategy section, 7 sources. Not published externally. |
 | B. Paper / מאמר | `manuscript/paper-en.md` (~8,000 words body), `manuscript/paper-he.md` | **Complete first draft (EN + HE)**, conceptual-framework paper, APA 7, Journal of Educational Change style. 49 references marked `[verify]`. Claim IDs in brackets are for traceability and will be removed before submission. |
-| C. Book / ספר | `book/00-outline-*`, chapters 01–06 (HE+EN), `book/graduate-profile-comparison-*` | **Outline + nine drafted chapters (1–7, 9, 10) + comparative chapter 8 (HE+EN)**, ~3,500–7,500 words each. Preface and appendices planned. |
+| C. Book / ספר | `book/00-outline-*`, chapters 01–06 (HE+EN), `book/graduate-profile-comparison-*` | **Outline + nine drafted chapters (1–7, 9, 10) + comparative chapter 8 (HE+EN)**, ~3,500–7,500 words each. Preface and appendices A–C drafted (Appendix A generated from `research/evidence_matrix.csv` by `scripts/build_appendix_a.py`). |
 | D. Website / אתר | `index.html`, `site/`, `scripts/build_site.py` | **New bilingual generator** (RTL/LTR, per-page HTML, search, evidence table, bibliography, archive). Built by GitHub Action on push. |
 
 ## Evidence base / בסיס הראיות
@@ -36,4 +36,4 @@ _Last updated: 2026-12-13 (Claude Code session). Earlier status entries are pres
 `learning/` and `presentation/` are discontinued (preserved, not developed).
 
 ## Next / הבא
-Book preface and appendices; author review of blog and chapters; full-text verification of `[verify]` references; manual check of comparison quotations.
+Author review of the book preface and appendices; author review of blog and chapters; full-text verification of `[verify]` references; manual check of comparison quotations.
