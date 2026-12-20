@@ -88,7 +88,7 @@
 
 ## מתי ראיות צריכות לשנות מדיניות, ומתי לעצור יוזמה
 
-זה השלב שרוב תוכניות הפיילוט מדלגות עליו. התוצאה היא מה שמכונה "פיילוטיטיס": פיילוטים שמצליחים, זוכים לחגיגה ולעולם אינם הופכים למדיניות (Huang et al.) [IM25; ביבליוגרפי בלבד]. הכשל ההפוך נפוץ באותה מידה: יוזמה פופולרית ונראית לעין מורחבת בלי ראיות שהיא עושה את מה שהיא מבטיחה. כפי שנכתב בחומרי היסוד של הפרויקט, יוזמה אינה מוצלחת רק משום שהפיילוט שלה פופולרי (H05). התרופה היא לכתוב **כללי החלטה** לפני שהפיילוט מתחיל:
+זה השלב שרוב תוכניות הפיילוט מדלגות עליו. התוצאה היא מה שמכונה "פיילוטיטיס": פיילוטים שמצליחים, זוכים לחגיגה ולעולם אינם הופכים למדיניות (Huang et al., 2017) [IM25; ביבליוגרפי בלבד]. הכשל ההפוך נפוץ באותה מידה: יוזמה פופולרית ונראית לעין מורחבת בלי ראיות שהיא עושה את מה שהיא מבטיחה. כפי שנכתב בחומרי היסוד של הפרויקט, יוזמה אינה מוצלחת רק משום שהפיילוט שלה פופולרי (H05). התרופה היא לכתוב **כללי החלטה** לפני שהפיילוט מתחיל:
 
 | החלטה | תנאים (שסוכמו מראש) |
 |---|---|
@@ -179,7 +179,7 @@
 - Education Endowment Foundation. Lesson Study trial, evaluation report (c. 2017). [T21] (משני; דורש בדיקה)
 - Garet et al. (2016). *Focusing on Mathematical Knowledge: The Impact of Content-Intensive Teacher Professional Development* (NCEE 2016-4010). [T08]
 - Hannan, M., Russell, J. L., Takahashi, S., & Park, S. (2015). *Journal of Teacher Education*, 66(5), 494–508. https://doi.org/10.1177/0022487115602126 [IM04]
-- Huang, F., et al. Beyond pilotitis. *Globalization and Health*. [IM25] (ביבליוגרפי בלבד)
+- Huang, F., Blaschke, S., & Lucas, H. (2017). Beyond pilotitis. *Globalization and Health*. [IM25] (ביבליוגרפי בלבד)
 - Lewis, C., & Perry, R. (2017). Lesson study to scale up research-based knowledge. *Journal for Research in Mathematics Education*, 48(3), 261–299. https://doi.org/10.5951/jresematheduc.48.3.0261 [IM19, T20]
 - Mehta, J., & Fine, S. (2019). *In Search of Deeper Learning*. Harvard University Press. [IM26] (משני)
 - OECD (2019). *TALIS 2018 Results (Volume I)*. https://doi.org/10.1787/1d0bc92a-en [T18]; OECD (2025). *Results from TALIS 2024*. [T19] (לא חולצו נתונים)

@@ -88,7 +88,7 @@ What the book offers the unit is a **specification**, not a mechanism. A school 
 
 ## When evidence should change policy, and when it should stop an initiative
 
-This is the step most pilot programmes skip. The result is "pilotitis": pilots that succeed, are celebrated and never become policy (Huang et al.) [IM25; bibliographic only]. The opposite failure is as common: a popular, visible initiative is scaled without evidence that it does what it claims. As the project's seed material puts it, an initiative is not successful merely because its pilot is popular (H05). The remedy is to write **decision rules** before the pilot begins:
+This is the step most pilot programmes skip. The result is "pilotitis": pilots that succeed, are celebrated and never become policy (Huang et al., 2017) [IM25; bibliographic only]. The opposite failure is as common: a popular, visible initiative is scaled without evidence that it does what it claims. As the project's seed material puts it, an initiative is not successful merely because its pilot is popular (H05). The remedy is to write **decision rules** before the pilot begins:
 
 | Decision | Conditions (agreed in advance) |
 |---|---|
@@ -176,7 +176,7 @@ A municipal network of eight secondary schools wants to try Recommendation 9: an
 - Education Endowment Foundation. Lesson Study trial, evaluation report (c. 2017). [T21] (secondary; needs checking)
 - Garet et al. (2016). *Focusing on Mathematical Knowledge: The Impact of Content-Intensive Teacher Professional Development* (NCEE 2016-4010). [T08]
 - Hannan, M., Russell, J. L., Takahashi, S., & Park, S. (2015). *Journal of Teacher Education*, 66(5), 494–508. https://doi.org/10.1177/0022487115602126 [IM04]
-- Huang, F., et al. Beyond pilotitis: taking digital health interventions to the national level in China and Uganda. *Globalization and Health*. [IM25] (bibliographic only)
+- Huang, F., Blaschke, S., & Lucas, H. (2017). Beyond pilotitis: taking digital health interventions to the national level in China and Uganda. *Globalization and Health*. [IM25] (bibliographic only)
 - Israel bagrut reform of 2022 and its cancellation in 2023, as reported by AACRAO EDGE. [GP11] (secondary)
 - Lewis, C., & Perry, R. (2017). Lesson study to scale up research-based knowledge. *Journal for Research in Mathematics Education*, 48(3), 261–299. https://doi.org/10.5951/jresematheduc.48.3.0261 [IM19, T20]
 - Mehta, J., & Fine, S. (2019). *In Search of Deeper Learning*. Harvard University Press. [IM26] (secondary)

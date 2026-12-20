@@ -32,7 +32,7 @@ The framework proposed here, *Innovation Within Constraints*, responds to both p
 
 ## 2. Research problem and questions
 
-The problem addressed is the *implementation gap* between ambitious statements of educational purpose and daily STEM teaching in a centralised, high-stakes examination system. The gap is not primarily one of vision. Israel already has a comprehensive national graduate profile with knowledge components, thirteen skills and five values (Ministry of Education, 2021) [GP07]; comparable documents exist in Singapore, Finland, Australia, Korea and many US states [GP01, GP17, GP25, GP28, GP22], and such portraits increasingly "blend together" (Stanford, 2023) [GP24]. Where evidence exists, the gap lies in implementation capacity and in the alignment of assessment with purpose; Singaporean scholars, for instance, describe a holistic vision coexisting with largely unchanged, exam-constrained classrooms (Deng et al., n.d.) [GP15].
+The problem addressed is the *implementation gap* between ambitious statements of educational purpose and daily STEM teaching in a centralised, high-stakes examination system. The gap is not primarily one of vision. Israel already has a comprehensive national graduate profile with knowledge components, thirteen skills and five values (Ministry of Education, 2021) [GP07]; comparable documents exist in Singapore, Finland, Australia, Korea and many US states [GP01, GP17, GP25, GP28, GP22], and such portraits increasingly "blend together" (Stanford, 2023) [GP24]. Where evidence exists, the gap lies in implementation capacity and in the alignment of assessment with purpose; Singaporean scholars, for instance, describe a holistic vision coexisting with largely unchanged, exam-constrained classrooms (Deng et al., 2013) [GP15].
 
 The paper asks four conceptual questions:
 
@@ -79,7 +79,7 @@ The evidence is encouraging but mixed. A meta-analysis of 60 causal studies foun
 
 Institutional theory explains ceremonial adoption: organisations gain legitimacy by conforming to institutionalised expectations while buffering their technical core (Meyer & Rowan, 1977) [IM10], and fields converge through coercive, mimetic and normative isomorphism (DiMaggio & Powell, 1983) [IM11]. Schools adapt reforms more often than reforms transform schools (Tyack & Cuban, 1995) [IM13]; teachers can sincerely believe they have transformed their practice while largely preserving it (Cohen, 1990) [IM16], partly because implementation is a problem of sense-making (Spillane et al., 2002) [IM17]. Innovations take hold mostly at the edges of the system rather than its instructional core (Elmore, 1996) [IM14], and in US high schools deeper learning appears more often at the periphery (electives, clubs, extracurricular activities) than in core classes (Mehta & Fine, 2019) [IM26, OR06].
 
-Alternatives to blueprint reform include problem-driven iterative adaptation, which builds capability through local problems, authorised experimentation and rapid feedback (Andrews et al., 2013) [IM01]; improvement science, with its disciplined small tests of change (Bryk et al., 2015; Hannan et al., 2015) [IM03, IM04]; and design-based implementation research (Penuel et al., 2011) [IM21]. Coburn (2003) redefines scale as depth, sustainability, spread and a shift in ownership, not the number of adopting sites [IM15]. Comprehensive school reform effects may take five or more years to appear (Borman et al., 2003) [IM18], and pilots frequently fail to scale (Huang et al., n.d.) [IM25].
+Alternatives to blueprint reform include problem-driven iterative adaptation, which builds capability through local problems, authorised experimentation and rapid feedback (Andrews et al., 2013) [IM01]; improvement science, with its disciplined small tests of change (Bryk et al., 2015; Hannan et al., 2015) [IM03, IM04]; and design-based implementation research (Penuel et al., 2011) [IM21]. Coburn (2003) redefines scale as depth, sustainability, spread and a shift in ownership, not the number of adopting sites [IM15]. Comprehensive school reform effects may take five or more years to appear (Borman et al., 2003) [IM18], and pilots frequently fail to scale (Huang et al., 2017) [IM25].
 
 ### 4.5 Artificial intelligence and STEM learning
 
@@ -307,7 +307,7 @@ Some questions in education require difficult decisions, structural change and l
 
 *Reference entries marked "[verify]" were checked only at bibliographic, secondary or search-result level, or have bibliographic details not yet confirmed, and must be read in full before submission.*
 
-AI Education Compass. (n.d.). *מצפן למדיניות חינוך, הכשרה ויישום מושכל של בינה מלאכותית בישראל: מסמך עמדה* [A compass for education, training and informed implementation of artificial intelligence policy in Israel: Position paper]. https://babook.co.il/media/blog/artifacts/ai-education-compass.pdf [verify: author list, date]
+AI Education Compass. (n.d.). *מצפן למדיניות חינוך, הכשרה ויישום מושכל של בינה מלאכותית בישראל: מסמך עמדה* [A compass for education, training and informed implementation of artificial intelligence policy in Israel: Position paper]. https://babook.co.il/media/blog/artifacts/ai-education-compass.pdf Written and edited by אבי סלמון, מריאנה וקסמן, ארנון בנטור, אלי איזנברג. [verify: date not stated in the document]
 
 Andrews, M., Pritchett, L., & Woolcock, M. (2013). Escaping capability traps through problem driven iterative adaptation (PDIA). *World Development, 51*, 234–244. https://doi.org/10.1016/j.worlddev.2013.05.011
 
@@ -359,7 +359,7 @@ Delors, J., et al. (1996). *Learning: The treasure within*. UNESCO. https://www.
 
 Deming, D. J., Cohodes, S., Jennings, J., & Jencks, C. (2016). School accountability, postsecondary attainment, and earnings. *Review of Economics and Statistics, 98*(5), 848–862. https://doi.org/10.1162/REST_a_00598
 
-Deng, Z., Gopinathan, S., & Lee, C. K.-E. (n.d.). The Singapore curriculum: Convergence, divergence, issues and challenges [Author accepted manuscript]. UCL Discovery. https://discovery.ucl.ac.uk/10143898/ [verify: book title, year]
+Deng, Z., Gopinathan, S., & Lee, C. K.-E. (2013). The Singapore curriculum: Convergence, divergence, issues and challenges. In Z. Deng, S. Gopinathan, & C. K.-E. Lee (Eds.), *Globalization and the Singapore curriculum: From policy to classroom* (pp. 263–275). Springer. https://doi.org/10.1007/978-981-4451-57-4_15
 
 DiMaggio, P. J., & Powell, W. W. (1983). The iron cage revisited: Institutional isomorphism and collective rationality in organizational fields. *American Sociological Review, 48*(2), 147–160. https://doi.org/10.2307/2095101
 
@@ -377,13 +377,13 @@ Garet, M. S., et al. (2016). *Focusing on mathematical knowledge: The impact of 
 
 Globes. (2018, May 8). [Report on the State Comptroller's audit of the "Meaningful Learning" reform]. https://www.globes.co.il/news/article.aspx?did=1001234999 [verify: primary State Comptroller report not read]
 
-Goodhart, C. A. E. (1984). Problems of monetary management: The U.K. experience. In *Monetary theory and practice*. Macmillan. https://link.springer.com/chapter/10.1007/978-1-349-17295-5_4 (Original work published 1975) [verify: pages]
+Goodhart, C. A. E. (1984). Problems of monetary management: The U.K. experience. In *Monetary theory and practice* (pp. 91–121). Macmillan. https://link.springer.com/chapter/10.1007/978-1-349-17295-5_4 (Original work published 1975)
 
 Guskey, T. R. (2002). Professional development and teacher change. *Teachers and Teaching, 8*(3), 381–391. https://doi.org/10.1080/135406002100000512
 
 Hannan, M., Russell, J. L., Takahashi, S., & Park, S. (2015). Using improvement science to better support beginning teachers: The case of the Building a Teaching Effectiveness Network. *Journal of Teacher Education, 66*(5), 494–508. https://doi.org/10.1177/0022487115602126
 
-Huang, F., et al. (n.d.). Beyond pilotitis: Taking digital health interventions to the national level in China and Uganda. *Globalization and Health*. https://www.ids.ac.uk/publications/beyond-pilotitis-taking-digital-health-interventions-to-the-national-level-in-china-and-uganda [verify: authors, year]
+Huang, F., Blaschke, S., & Lucas, H. (2017). Beyond pilotitis: Taking digital health interventions to the national level in China and Uganda. *Globalization and Health, 13*, Article 49. https://doi.org/10.1186/s12992-017-0275-z
 
 International Commission on the Futures of Education. (2021). *Reimagining our futures together: A new social contract for education*. UNESCO. ISBN 978-92-3-100478-0
 
@@ -419,7 +419,7 @@ Lynch, K., Hill, H. C., Gonzalez, K. E., & Pollard, C. (2019). Strengthening the
 
 McTighe, J., & Wiggins, G. (2012). *Understanding by design framework* [White paper]. ASCD. https://ascd.org/ASCD/pdf/siteASCD/publications/UbD_WhitePaper0312.pdf
 
-Mehta, J., & Fine, S. (2019). *In search of deeper learning*. Harvard University Press. See also https://www.gse.harvard.edu/ideas/ed-magazine/17/01/why-periphery-often-more-powerful-core [verify: book not read; subtitle]
+Mehta, J., & Fine, S. (2019). *In search of deeper learning: The quest to remake the American high school*. Harvard University Press. https://doi.org/10.4159/9780674239951 See also https://www.gse.harvard.edu/ideas/ed-magazine/17/01/why-periphery-often-more-powerful-core [verify: book not read]
 
 Messick, S. (1995). Validity of psychological assessment: Validation of inferences from persons' responses and performances as scientific inquiry into score meaning. *American Psychologist, 50*(9), 741–749. https://doi.org/10.1037/0003-066X.50.9.741
 

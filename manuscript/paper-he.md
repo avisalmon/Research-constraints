@@ -34,7 +34,7 @@
 
 ## 2. בעיית המחקר ושאלות המחקר
 
-הבעיה הנדונה היא *פער היישום* (implementation gap) בין הצהרות שאפתניות על תכלית החינוך לבין הוראת STEM היומיומית במערכת ריכוזית של בחינות עתירות סיכון. אין זה בעיקרו פער של חזון. בישראל כבר קיימת דמות בוגר לאומית מקיפה, הכוללת רכיבי ידע, שלוש־עשרה מיומנויות וחמישה ערכים (Ministry of Education, 2021) [GP07]; מסמכים דומים קיימים בסינגפור, בפינלנד, באוסטרליה, בקוריאה ובמדינות רבות בארצות הברית [GP01, GP17, GP25, GP28, GP22], ו"דיוקנאות" כאלה הולכים ו"מתמזגים זה בזה" (Stanford, 2023) [GP24]. במקומות שבהם יש ראיות, הפער נמצא ביכולת היישום ובהלימה בין ההערכה לבין התכלית; חוקרים מסינגפור, למשל, מתארים חזון הוליסטי המתקיים לצד כיתות שכמעט לא השתנו ושממשיכות להיות כבולות לבחינות (Deng et al., n.d.) [GP15].
+הבעיה הנדונה היא *פער היישום* (implementation gap) בין הצהרות שאפתניות על תכלית החינוך לבין הוראת STEM היומיומית במערכת ריכוזית של בחינות עתירות סיכון. אין זה בעיקרו פער של חזון. בישראל כבר קיימת דמות בוגר לאומית מקיפה, הכוללת רכיבי ידע, שלוש־עשרה מיומנויות וחמישה ערכים (Ministry of Education, 2021) [GP07]; מסמכים דומים קיימים בסינגפור, בפינלנד, באוסטרליה, בקוריאה ובמדינות רבות בארצות הברית [GP01, GP17, GP25, GP28, GP22], ו"דיוקנאות" כאלה הולכים ו"מתמזגים זה בזה" (Stanford, 2023) [GP24]. במקומות שבהם יש ראיות, הפער נמצא ביכולת היישום ובהלימה בין ההערכה לבין התכלית; חוקרים מסינגפור, למשל, מתארים חזון הוליסטי המתקיים לצד כיתות שכמעט לא השתנו ושממשיכות להיות כבולות לבחינות (Deng et al., 2013) [GP15].
 
 המאמר שואל ארבע שאלות מושגיות:
 
@@ -81,7 +81,7 @@ Guskey (2002) הציע כי אמונותיהם של מורים משתנות פע
 
 התיאוריה המוסדית מסבירה אימוץ טקסי: ארגונים זוכים בלגיטימיות כשהם מתיישרים עם ציפיות ממוסדות, ובה בעת מגוננים על הליבה הטכנית שלהם (Meyer & Rowan, 1977) [IM10], ושדות ארגוניים מתכנסים זה אל זה באמצעות איזומורפיזם כפייתי, חיקויי ונורמטיבי (DiMaggio & Powell, 1983) [IM11]. בתי ספר מתאימים את הרפורמות לעצמם יותר משהרפורמות משנות את בתי הספר (Tyack & Cuban, 1995) [IM13]; מורים יכולים להאמין בכנות ששינו את דרכי עבודתם מן היסוד, בעוד שבפועל שימרו אותן במידה רבה (Cohen, 1990) [IM16], בין השאר משום שיישום הוא בעיה של הבניית משמעות (sense-making) (Spillane et al., 2002) [IM17]. חידושים נקלטים בעיקר בשולי המערכת ולא בליבת ההוראה שלה (Elmore, 1996) [IM14], ובבתי ספר תיכוניים בארצות הברית למידה עמוקה מופיעה לעיתים קרובות יותר בשוליים (מקצועות בחירה, חוגים ופעילויות חוץ־לימודיות) מאשר בשיעורי הליבה (Mehta & Fine, 2019) [IM26, OR06].
 
-החלופות לרפורמה על פי תוכנית־אב (blueprint) כוללות הסתגלות איטרטיבית מונעת־בעיה (problem-driven iterative adaptation), הבונה יכולת באמצעות בעיות מקומיות, ניסוי מורשה ומשוב מהיר (Andrews et al., 2013) [IM01]; מדע השיפור (improvement science), על בדיקות השינוי הקטנות והממושמעות שלו (Bryk et al., 2015; Hannan et al., 2015) [IM03, IM04]; ומחקר יישום מבוסס־תכנון (design-based implementation research, DBIR) (Penuel et al., 2011) [IM21]. Coburn (2003) מגדירה מחדש את ההרחבה (scale) כעומק, קיימות, התפשטות והעברת בעלות, ולא כמספר האתרים המאמצים [IM15]. השפעותיהן של רפורמות בית־ספריות כוללניות עשויות להתגלות רק לאחר חמש שנים או יותר (Borman et al., 2003) [IM18], ותוכניות חלוץ (פיילוטים) נכשלות לעיתים קרובות בהרחבה (Huang et al., n.d.) [IM25].
+החלופות לרפורמה על פי תוכנית־אב (blueprint) כוללות הסתגלות איטרטיבית מונעת־בעיה (problem-driven iterative adaptation), הבונה יכולת באמצעות בעיות מקומיות, ניסוי מורשה ומשוב מהיר (Andrews et al., 2013) [IM01]; מדע השיפור (improvement science), על בדיקות השינוי הקטנות והממושמעות שלו (Bryk et al., 2015; Hannan et al., 2015) [IM03, IM04]; ומחקר יישום מבוסס־תכנון (design-based implementation research, DBIR) (Penuel et al., 2011) [IM21]. Coburn (2003) מגדירה מחדש את ההרחבה (scale) כעומק, קיימות, התפשטות והעברת בעלות, ולא כמספר האתרים המאמצים [IM15]. השפעותיהן של רפורמות בית־ספריות כוללניות עשויות להתגלות רק לאחר חמש שנים או יותר (Borman et al., 2003) [IM18], ותוכניות חלוץ (פיילוטים) נכשלות לעיתים קרובות בהרחבה (Huang et al., 2017) [IM25].
 
 ### 4.5 בינה מלאכותית ולמידת STEM
 
@@ -305,7 +305,7 @@ P6 ראויה להדגשה: תיאוריה של שינוי בתוך אילוצי
 
 *רשומות המסומנות "[verify]" נבדקו רק ברמה ביבליוגרפית, משנית או ברמת תוצאת חיפוש, או שפרטיהן הביבליוגרפיים טרם אומתו, ויש לקרוא אותן במלואן לפני ההגשה.*
 
-AI Education Compass. (n.d.). *מצפן למדיניות חינוך, הכשרה ויישום מושכל של בינה מלאכותית בישראל: מסמך עמדה* [A compass for education, training and informed implementation of artificial intelligence policy in Israel: Position paper]. https://babook.co.il/media/blog/artifacts/ai-education-compass.pdf [verify: author list, date]
+AI Education Compass. (n.d.). *מצפן למדיניות חינוך, הכשרה ויישום מושכל של בינה מלאכותית בישראל: מסמך עמדה* [A compass for education, training and informed implementation of artificial intelligence policy in Israel: Position paper]. https://babook.co.il/media/blog/artifacts/ai-education-compass.pdf Written and edited by אבי סלמון, מריאנה וקסמן, ארנון בנטור, אלי איזנברג. [verify: date not stated in the document]
 
 Andrews, M., Pritchett, L., & Woolcock, M. (2013). Escaping capability traps through problem driven iterative adaptation (PDIA). *World Development, 51*, 234–244. https://doi.org/10.1016/j.worlddev.2013.05.011
 
@@ -357,7 +357,7 @@ Delors, J., et al. (1996). *Learning: The treasure within*. UNESCO. https://www.
 
 Deming, D. J., Cohodes, S., Jennings, J., & Jencks, C. (2016). School accountability, postsecondary attainment, and earnings. *Review of Economics and Statistics, 98*(5), 848–862. https://doi.org/10.1162/REST_a_00598
 
-Deng, Z., Gopinathan, S., & Lee, C. K.-E. (n.d.). The Singapore curriculum: Convergence, divergence, issues and challenges [Author accepted manuscript]. UCL Discovery. https://discovery.ucl.ac.uk/10143898/ [verify: book title, year]
+Deng, Z., Gopinathan, S., & Lee, C. K.-E. (2013). The Singapore curriculum: Convergence, divergence, issues and challenges. In Z. Deng, S. Gopinathan, & C. K.-E. Lee (Eds.), *Globalization and the Singapore curriculum: From policy to classroom* (pp. 263–275). Springer. https://doi.org/10.1007/978-981-4451-57-4_15
 
 DiMaggio, P. J., & Powell, W. W. (1983). The iron cage revisited: Institutional isomorphism and collective rationality in organizational fields. *American Sociological Review, 48*(2), 147–160. https://doi.org/10.2307/2095101
 
@@ -375,13 +375,13 @@ Garet, M. S., et al. (2016). *Focusing on mathematical knowledge: The impact of 
 
 Globes. (2018, May 8). [Report on the State Comptroller's audit of the "Meaningful Learning" reform]. https://www.globes.co.il/news/article.aspx?did=1001234999 [verify: primary State Comptroller report not read]
 
-Goodhart, C. A. E. (1984). Problems of monetary management: The U.K. experience. In *Monetary theory and practice*. Macmillan. https://link.springer.com/chapter/10.1007/978-1-349-17295-5_4 (Original work published 1975) [verify: pages]
+Goodhart, C. A. E. (1984). Problems of monetary management: The U.K. experience. In *Monetary theory and practice* (pp. 91–121). Macmillan. https://link.springer.com/chapter/10.1007/978-1-349-17295-5_4 (Original work published 1975)
 
 Guskey, T. R. (2002). Professional development and teacher change. *Teachers and Teaching, 8*(3), 381–391. https://doi.org/10.1080/135406002100000512
 
 Hannan, M., Russell, J. L., Takahashi, S., & Park, S. (2015). Using improvement science to better support beginning teachers: The case of the Building a Teaching Effectiveness Network. *Journal of Teacher Education, 66*(5), 494–508. https://doi.org/10.1177/0022487115602126
 
-Huang, F., et al. (n.d.). Beyond pilotitis: Taking digital health interventions to the national level in China and Uganda. *Globalization and Health*. https://www.ids.ac.uk/publications/beyond-pilotitis-taking-digital-health-interventions-to-the-national-level-in-china-and-uganda [verify: authors, year]
+Huang, F., Blaschke, S., & Lucas, H. (2017). Beyond pilotitis: Taking digital health interventions to the national level in China and Uganda. *Globalization and Health, 13*, Article 49. https://doi.org/10.1186/s12992-017-0275-z
 
 International Commission on the Futures of Education. (2021). *Reimagining our futures together: A new social contract for education*. UNESCO. ISBN 978-92-3-100478-0
 
@@ -417,7 +417,7 @@ Lynch, K., Hill, H. C., Gonzalez, K. E., & Pollard, C. (2019). Strengthening the
 
 McTighe, J., & Wiggins, G. (2012). *Understanding by design framework* [White paper]. ASCD. https://ascd.org/ASCD/pdf/siteASCD/publications/UbD_WhitePaper0312.pdf
 
-Mehta, J., & Fine, S. (2019). *In search of deeper learning*. Harvard University Press. See also https://www.gse.harvard.edu/ideas/ed-magazine/17/01/why-periphery-often-more-powerful-core [verify: book not read; subtitle]
+Mehta, J., & Fine, S. (2019). *In search of deeper learning: The quest to remake the American high school*. Harvard University Press. https://doi.org/10.4159/9780674239951 See also https://www.gse.harvard.edu/ideas/ed-magazine/17/01/why-periphery-often-more-powerful-core [verify: book not read]
 
 Messick, S. (1995). Validity of psychological assessment: Validation of inferences from persons' responses and performances as scientific inquiry into score meaning. *American Psychologist, 50*(9), 741–749. https://doi.org/10.1037/0003-066X.50.9.741
 

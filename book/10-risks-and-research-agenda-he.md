@@ -171,7 +171,7 @@
 - Fan, Y., et al. (2025). Beware of metacognitive laziness. *British Journal of Educational Technology*. https://doi.org/10.1111/bjet.13544 [AI12]
 - Fullan, M., Quinn, J., & McEachen, J. (2018). *Deep Learning: Engage the World Change the World*. Corwin. [OR04] (ביבליוגרפי; לא נקרא)
 - Garet et al. (2016). *Focusing on Mathematical Knowledge* (NCEE 2016-4010). [T08]
-- Huang, F., et al. Beyond pilotitis. *Globalization and Health*. [IM25] (ביבליוגרפי בלבד)
+- Huang, F., Blaschke, S., & Lucas, H. (2017). Beyond pilotitis. *Globalization and Health*. [IM25] (ביבליוגרפי בלבד)
 - Kalyuga, S., Ayres, P., Chandler, P., & Sweller, J. (2003). The expertise reversal effect. *Educational Psychologist*, 38(1). https://doi.org/10.1207/s15326985ep3801_4 [AI18]
 - Kennedy, M. M. (2016). How does professional development improve teaching? *Review of Educational Research*, 86(4), 945–980. https://doi.org/10.3102/0034654315626800 [T06]
 - Koretz, D., Stecher, B., Klein, S., & McCaffrey, D. (1994). The Vermont portfolio assessment program. *Educational Measurement: Issues and Practice*, 13(3), 5–16. https://doi.org/10.1111/j.1745-3992.1994.tb00443.x [A16]
