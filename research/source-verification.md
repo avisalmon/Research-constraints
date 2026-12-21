@@ -38,3 +38,27 @@ Supersedes the "not found" conclusions in `israeli-sources.md`. All three source
 
 ## Design principle adopted from expert feedback
 Expert feedback on the draft blog cautioned against recommending practices to teachers before they have been tried. Every recommendation is therefore labelled a *proposal to be piloted and evaluated*, and the evolutionary strategy requires a small, documented pilot before any recommendation is generalised.
+
+## Reference verification pass — 2026-12-21
+
+Paper `[verify]` marks reduced from 22 to 5. Each source below was checked against an accessible text on 2026-12-21; the level reached is stated.
+
+| Reference | What was read | Result |
+|---|---|---|
+| State Comptroller (2018), report 68C, pp. 753–797 | Primary report (library.mevaker.gov.il) | Replaces the Globes citation. Confirms: reform applied to all schools at once, implemented without basic infrastructure, teachers left "ללא הכוונה שיטתית, ללא ידע וללא כלים". Paper wording now follows the report. |
+| RAMA (2016) | Report (March 2016) | Confirms concepts absorbed and "הפער בין הרמה המושגית לרמה היישומית עודנו גדול". |
+| Ministry of Education (2012) | Guide, "תדריך מנהלת: אזורי בחירה מבוקרת" | Title corrected. Confirms accompaniment, evaluation, knowledge pooling, dissemination, learning community. |
+| Rosenfeld et al. (2011), Brookdale M-68-11 | Publication page (English summary) | Added to support that the unit nurtures initiatives that derive from schools. |
+| Garet et al. (2016) | IES report page | Full author list added; PD raised teacher knowledge, no positive effect on student achievement. |
+| Delors et al. (1996) | UNEVOC catalogue record | Full title confirmed; contents include "The four pillars of education". |
+| OECD/EC (2026) | OECD publication page | Framework of desired AI-literacy outcomes for primary and secondary learners; paper sentence adjusted. |
+| Jackson (2018), Sims & Fletcher-Wood (2021), Credé et al. (2017), Elmore (1996) | Abstracts | Claims match. Elmore sentence narrowed to "rarely take hold close to the instructional core". |
+| Cohen & Hill (2000) | Authors' CPRE working paper RR-39 (1998) | Gains tied to teacher learning grounded in the student curriculum and the CLAS assessment. |
+| Kingston & Nash (2011) | Briggs et al. (2012) commentary | 13 studies, mean effect ≈ 0.20, far below the often-cited 0.4–0.7. |
+| Wiggins (1990) | ERIC Digest ED328611 (same text) | Confirmed; ERIC link added. |
+| Augustsson (2021) | Article page | Change Laboratory surfaces contradictions; paper wording adjusted (the article attributes learning mainly to abstract–concrete movement). |
+| Bryk et al. (2015) | Book introduction | "improvement science deploys rapid tests of change". |
+| Fullan et al. (2018) | Publisher page | NPDL, 6Cs, collaborative inquiry, whole-system conditions. |
+| Mehta & Fine (2019) | Authors' essay (HGSE, 2017) | Vitality in electives/extracurriculars rather than core classes. |
+
+Still marked `[verify]`: Compass (no date in the document), Armony & Hazzan (pre-publication ISBN placeholder), Koretz et al. (1994; reliability figures not read), Lortie (1975) and Tyack & Cuban (1995) (books not read; authors' own summaries consistent).

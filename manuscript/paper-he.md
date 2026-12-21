@@ -28,7 +28,7 @@
 
 העיתוי חשוב משתי סיבות. הראשונה היא הבינה המלאכותית עצמה. ראיות ניסויות מראות כי בינה מלאכותית יוצרת עשויה לשפר את איכות העבודה שתלמידים מבצעים בסיועה, ובה בעת להוריד את ביצועיהם בהמשך כשהם פועלים בלעדיה (Bastani et al., 2025) [AI01], וכן לשפר תוצרים בלי לשפר רכישת ידע או העברה (transfer) (Fan et al., 2025) [AI12]. מערכת השופטת למידה על פי תוצרים מסתכנת בכך שתזהה עבודה שהואצלה למכונה כמיומנות. במקביל, הבינה המלאכותית מעלה את ערכן של יכולות שקשה להאציל, כמו שיקול דעת תחומי והיכולת לפקח על תוצרי המכונה ולהעריך אותם (Dell'Acqua et al., 2026; Lee et al., 2025) [AI16, AI17]. משום כך, השאלה *איזה בוגר* חינוך STEM אמור לפתח דחופה כיום יותר מבעבר.
 
-הסיבה השנייה היא ההיסטוריה של רפורמות מערכתיות. בתי ספר קולטים רפורמות באמצעות "תיקונים קטנים" הדרגתיים (tinkering) (Tyack & Cuban, 1995) [IM13], מאמצים את סממניהן הפורמליים תוך ניתוקם מן העבודה בכיתה (Meyer & Rowan, 1977) [IM10], ולעיתים רחוקות מעבירים פרקטיקה טובה אל ליבת ההוראה (Elmore, 1996) [IM14]. ישראל מספקת לכך המחשה מקומית. על רפורמת "למידה משמעותית", שהונהגה בכל בתי הספר בבת אחת החל משנת הלימודים תשע"ה (2014–15), נכתב בדוח של מבקר המדינה משנת 2018, כפי שדווח בעיתונות, כי יושמה בחיפזון והותירה את המורים ללא הנחיה וכלים שיטתיים (Globes, 2018) [IM24, GP10]; הערכה ארצית מצאה כי בתי הספר הפנימו את מושגי הרפורמה, אך המרחק בין המושגים לבין המעשה נותר גדול (RAMA, 2016) [GP09].
+הסיבה השנייה היא ההיסטוריה של רפורמות מערכתיות. בתי ספר קולטים רפורמות באמצעות "תיקונים קטנים" הדרגתיים (tinkering) (Tyack & Cuban, 1995) [IM13], מאמצים את סממניהן הפורמליים תוך ניתוקם מן העבודה בכיתה (Meyer & Rowan, 1977) [IM10], ולעיתים רחוקות מעבירים פרקטיקה טובה אל ליבת ההוראה (Elmore, 1996) [IM14]. ישראל מספקת לכך המחשה מקומית. על רפורמת "למידה משמעותית", שהונהגה בכל בתי הספר בבת אחת החל משנת הלימודים תשע"ה (2014–15), נכתב בדוח מבקר המדינה משנת 2018 כי יושמה ללא התשתית הבסיסית שנדרשה והותירה את המורים "ללא הכוונה שיטתית, ללא ידע וללא כלים" (State Comptroller of Israel, 2018) [IM24, GP10]; הערכה ארצית מצאה כי בתי הספר הפנימו את מושגי הרפורמה, אך המרחק בין המושגים לבין המעשה נותר גדול (RAMA, 2016) [GP09].
 
 המסגרת המוצעת כאן, *חדשנות בתוך אילוצים*, נותנת מענה לשני הלחצים הללו. העיקרון המנחה שלה מורכב מארבעה משפטים. דמות הבוגר מגדירה את הכיוון. האילוצים המוסדיים מעצבים את הדרך. יוזמות מעשיות מאפשרות תנועה. מורים ותלמידים מתפתחים יחד. המאמר מסביר מה משמעותו של כל אחד מהם, מה תומך בו, היכן הוא פגיע וכיצד אפשר להראות שהוא שגוי.
 
@@ -79,13 +79,13 @@ Guskey (2002) הציע כי אמונותיהם של מורים משתנות פע
 
 ### 4.4 שינוי מוסדי
 
-התיאוריה המוסדית מסבירה אימוץ טקסי: ארגונים זוכים בלגיטימיות כשהם מתיישרים עם ציפיות ממוסדות, ובה בעת מגוננים על הליבה הטכנית שלהם (Meyer & Rowan, 1977) [IM10], ושדות ארגוניים מתכנסים זה אל זה באמצעות איזומורפיזם כפייתי, חיקויי ונורמטיבי (DiMaggio & Powell, 1983) [IM11]. בתי ספר מתאימים את הרפורמות לעצמם יותר משהרפורמות משנות את בתי הספר (Tyack & Cuban, 1995) [IM13]; מורים יכולים להאמין בכנות ששינו את דרכי עבודתם מן היסוד, בעוד שבפועל שימרו אותן במידה רבה (Cohen, 1990) [IM16], בין השאר משום שיישום הוא בעיה של הבניית משמעות (sense-making) (Spillane et al., 2002) [IM17]. חידושים נקלטים בעיקר בשולי המערכת ולא בליבת ההוראה שלה (Elmore, 1996) [IM14], ובבתי ספר תיכוניים בארצות הברית למידה עמוקה מופיעה לעיתים קרובות יותר בשוליים (מקצועות בחירה, חוגים ופעילויות חוץ־לימודיות) מאשר בשיעורי הליבה (Mehta & Fine, 2019) [IM26, OR06].
+התיאוריה המוסדית מסבירה אימוץ טקסי: ארגונים זוכים בלגיטימיות כשהם מתיישרים עם ציפיות ממוסדות, ובה בעת מגוננים על הליבה הטכנית שלהם (Meyer & Rowan, 1977) [IM10], ושדות ארגוניים מתכנסים זה אל זה באמצעות איזומורפיזם כפייתי, חיקויי ונורמטיבי (DiMaggio & Powell, 1983) [IM11]. בתי ספר מתאימים את הרפורמות לעצמם יותר משהרפורמות משנות את בתי הספר (Tyack & Cuban, 1995) [IM13]; מורים יכולים להאמין בכנות ששינו את דרכי עבודתם מן היסוד, בעוד שבפועל שימרו אותן במידה רבה (Cohen, 1990) [IM16], בין השאר משום שיישום הוא בעיה של הבניית משמעות (sense-making) (Spillane et al., 2002) [IM17]. חידושים מתקשים להיקלט בקרבת ליבת ההוראה (Elmore, 1996) [IM14], ובבתי ספר תיכוניים בארצות הברית למידה עמוקה מופיעה לעיתים קרובות יותר בשוליים (מקצועות בחירה, חוגים ופעילויות חוץ־לימודיות) מאשר בשיעורי הליבה (Mehta & Fine, 2019) [IM26, OR06].
 
 החלופות לרפורמה על פי תוכנית־אב (blueprint) כוללות הסתגלות איטרטיבית מונעת־בעיה (problem-driven iterative adaptation), הבונה יכולת באמצעות בעיות מקומיות, ניסוי מורשה ומשוב מהיר (Andrews et al., 2013) [IM01]; מדע השיפור (improvement science), על בדיקות השינוי הקטנות והממושמעות שלו (Bryk et al., 2015; Hannan et al., 2015) [IM03, IM04]; ומחקר יישום מבוסס־תכנון (design-based implementation research, DBIR) (Penuel et al., 2011) [IM21]. Coburn (2003) מגדירה מחדש את ההרחבה (scale) כעומק, קיימות, התפשטות והעברת בעלות, ולא כמספר האתרים המאמצים [IM15]. השפעותיהן של רפורמות בית־ספריות כוללניות עשויות להתגלות רק לאחר חמש שנים או יותר (Borman et al., 2003) [IM18], ותוכניות חלוץ (פיילוטים) נכשלות לעיתים קרובות בהרחבה (Huang et al., 2017) [IM25].
 
 ### 4.5 בינה מלאכותית ולמידת STEM
 
-מסגרות של אוריינות בינה מלאכותית מתכנסות סביב הבנה, הערכה ושימוש אתי ככשירויות הנדרשות מכל אדם (Long & Magerko, 2020; Touretzky et al., 2019) [AI05, AI07]. מסגרת התלמידים של אונסק"ו מגדירה ארבעה היבטים (תפיסה ממוקדת־אדם, אתיקה, טכניקות ויישומים, ותכנון מערכות) לאורך שלוש רמות התקדמות, הבנה, יישום ויצירה, שמדינות מתבקשות להתאים לעצמן (Miao et al., 2024) [AI02]. כמו כן פורסמה מסגרת לאוריינות בינה מלאכותית לבתי ספר מטעם הנציבות האירופית וה־OECD (European Commission & OECD, 2026) [AI04]; תוכנה לא אומת לצורך מאמר זה.
+מסגרות של אוריינות בינה מלאכותית מתכנסות סביב הבנה, הערכה ושימוש אתי ככשירויות הנדרשות מכל אדם (Long & Magerko, 2020; Touretzky et al., 2019) [AI05, AI07]. מסגרת התלמידים של אונסק"ו מגדירה ארבעה היבטים (תפיסה ממוקדת־אדם, אתיקה, טכניקות ויישומים, ותכנון מערכות) לאורך שלוש רמות התקדמות, הבנה, יישום ויצירה, שמדינות מתבקשות להתאים לעצמן (Miao et al., 2024) [AI02]. כמו כן פורסמה מסגרת לאוריינות בינה מלאכותית לבתי ספר מטעם הנציבות האירופית וה־OECD (European Commission & OECD, 2026) [AI04]; היא מגדירה תוצרי אוריינות בינה מלאכותית רצויים ללומדים בבית הספר היסודי והעל־יסודי.
 
 מבחינה אמפירית, העיצוב הוא המכריע. במחקר שבו הוקצו כיתות באופן אקראי, ובו השתתפו קרוב ל־1,000 תלמידי תיכון בטורקיה, ממשק GPT כללי העלה את ביצועי התרגול בסיוע ב־48%, אך הוריד את הביצועים המאוחרים ללא סיוע ב־17% ביחס לקבוצת הביקורת, ואילו מורה פרטי מבוסס בינה מלאכותית עם פיגומים העלה את ביצועי התרגול ב־127% והותיר את הביצועים ללא סיוע ברמה שאינה ניתנת להבחנה מזו של קבוצת הביקורת (Bastani et al., 2025) [AI01]. מורה פרטי מבוסס בינה מלאכותית שתוכנן בקפידה הניב שיפור קצר טווח לעומת למידה פעילה בקורס פיזיקה באוניברסיטה (Kestin et al., 2025) [AI09]. הסטה קוגניטיבית (cognitive offloading) אינה טובה או רעה כשלעצמה, אך הסטה הרגלית עלולה לשחוק את המיומנויות שהיא מחליפה (Risko & Gilbert, 2016) [AI13]; הראיות לכך בהקשר של בינה מלאכותית יוצרת מרמזות, אך הן ברובן מתאמיות [AI14, AI16]. בניסוי שדה שבו השתתפו 758 יועצים, הבינה המלאכותית שיפרה את הביצועים בתוך גבול היכולות שלה, אך הפחיתה את הסיכוי לתשובות נכונות מחוץ לו (Dell'Acqua et al., 2026) [AI17]. כדי לזהות מתי הבינה המלאכותית טועה נדרשת מומחיות תחומית; כשירות בעבודה עם בינה מלאכותית מרחיבה את הידע הדיסציפלינרי ואינה מחליפה אותו.
 
@@ -142,7 +142,7 @@ Armony ו־Hazzan (2026; מהדורה אנגלית 2024) מציעים מסגרת
 
 ### 6.3 מאילוצים לתשומות תכנון
 
-להתייחס לאילוצים כאל תשומות תכנון פירושו שכל יוזמה מציינת אילו אילוצים היא עוקפת, בתוך אילו אילוצים היא פועלת ואילו אילוצים יהיה עליה לשנות, ושאילוצים הדורשים הרשאה פורמלית (למשל הכרה בפרויקטים של תלמידים במסגרת הבגרות) מופנים אל הגורם המוסמך לגביהם, במקום לעקוף אותם בשקט. הרעיון שאילוצים יכולים להיות פוריים אינו חדש: מצפן ההוראה של ה־OECD (OECD Teaching Compass) כולל, כחלק מפעלנות המורים, תגובות יצירתיות לנוקשות מוסדית (OECD, 2025, p. 18) [R06, OR01], ומסורת מעבדת השינוי (Change Laboratory) רואה בסתירות בתוך מערכות פעילות מנועים לשינוי (Augustsson, 2021) [OR14]. מה שהמסגרת מוסיפה הוא כלל לשימוש באילוצים לצורך בחירת יוזמות (סעיף 7.2).
+להתייחס לאילוצים כאל תשומות תכנון פירושו שכל יוזמה מציינת אילו אילוצים היא עוקפת, בתוך אילו אילוצים היא פועלת ואילו אילוצים יהיה עליה לשנות, ושאילוצים הדורשים הרשאה פורמלית (למשל הכרה בפרויקטים של תלמידים במסגרת הבגרות) מופנים אל הגורם המוסמך לגביהם, במקום לעקוף אותם בשקט. הרעיון שאילוצים יכולים להיות פוריים אינו חדש: מצפן ההוראה של ה־OECD (OECD Teaching Compass) כולל, כחלק מפעלנות המורים, תגובות יצירתיות לנוקשות מוסדית (OECD, 2025, p. 18) [R06, OR01], והתערבויות מסוג מעבדת שינוי (Change Laboratory) חושפות סתירות בתוך מערכת פעילות כדי שהעוסקים בה יתכננו פרקטיקה חדשה (Augustsson, 2021) [OR14]. מה שהמסגרת מוסיפה הוא כלל לשימוש באילוצים לצורך בחירת יוזמות (סעיף 7.2).
 
 ## 7. המסגרת המוצעת
 
@@ -203,7 +203,7 @@ Armony ו־Hazzan (2026; מהדורה אנגלית 2024) מציעים מסגרת
 
 הסיכון העיקרי הוא זה שזיהו Elmore, וכן Mehta ו־Fine: יוזמות התואמות את האילוצים הן בדיוק מסוג היוזמות שצפויות לשגשג בשוליים ולהישאר שם [IM14, IM26]. שבוע נושא או תחרות וולונטרית יכולים להצליח במונחים שלהם בעוד שליבת ההוראה הנבחנת לא נגעה בה יד, והתיאוריה המוסדית צופה שמערכת יכולה להציג יוזמות כאלה כראיה לשינוי ובה בעת לנתק אותן מעבודתה הטכנית [IM10]. המסגרת מגיבה לכך במתן עדיפות ליוזמות המתחברות לליבה הנבחנת (המלצה 1 קושרת פרויקטים של תלמידים להכרה בבגרות), ובהתייחסות לתנועה מהשוליים אל הליבה כאל השערה שיש לבדוק (P3), ולא כתוצר לוואי צפוי.
 
-בישראל כבר קיימת תשתית לחלק ניכר מהמעגל הזה: אגף ניסויים ויוזמות במשרד החינוך תומך בניסויים ביוזמת בתי ספר באמצעות ליווי מקצועי, הערכה, ריכוז ידע והפצה דרך קהילות לומדות (Ministry of Education, 2012) [OR13]. המסגרת אינה באה להחליף את המנגנון הזה; היא מציעה כיצד אפשר לבחור את היוזמות הנכנסות אליו, כיצד המורים בתוכו יכולים להתפתח, וכיצד אפשר לשפוט את הרחבתן.
+בישראל כבר קיימת תשתית לחלק ניכר מהמעגל הזה: אגף ניסויים ויוזמות במשרד החינוך תומך בניסויים ביוזמת בתי ספר באמצעות ליווי מקצועי, הערכה, ריכוז ידע והפצה דרך קהילות לומדות (Ministry of Education, 2012; Rosenfeld et al., 2011) [OR13]. המסגרת אינה באה להחליף את המנגנון הזה; היא מציעה כיצד אפשר לבחור את היוזמות הנכנסות אליו, כיצד המורים בתוכו יכולים להתפתח, וכיצד אפשר לשפוט את הרחבתן.
 
 ## 9. יישומים מעשיים: עשר יוזמות להמחשה
 
@@ -315,7 +315,7 @@ Armony, Y., & Hazzan, O. (2026). *הבלתי נמנעות של בינה מלאכ
 
 Au, W. (2007). High-stakes testing and curricular control: A qualitative metasynthesis. *Educational Researcher, 36*(5), 258–267. https://doi.org/10.3102/0013189X07306523
 
-Augustsson, D. (2021). Expansive learning in a change laboratory intervention for teachers. *Journal of Educational Change, 22*(4), 475–499. https://doi.org/10.1007/s10833-020-09404-0 [verify: full text not read]
+Augustsson, D. (2021). Expansive learning in a change laboratory intervention for teachers. *Journal of Educational Change, 22*(4), 475–499. https://doi.org/10.1007/s10833-020-09404-0
 
 Bastani, H., Bastani, O., Sungu, A., Ge, H., Kabakcı, Ö., & Mariman, R. (2025). Generative AI without guardrails can harm learning: Evidence from high school mathematics. *Proceedings of the National Academy of Sciences, 122*(26), e2422633122. https://doi.org/10.1073/pnas.2422633122
 
@@ -333,7 +333,7 @@ Blass, N. (2014). *Bagrut exams: Issues and recommendations for reform* (Policy 
 
 Borman, G. D., Hewes, G. M., Overman, L. T., & Brown, S. (2003). Comprehensive school reform and achievement: A meta-analysis. *Review of Educational Research, 73*(2), 125–230. https://doi.org/10.3102/00346543073002125
 
-Bryk, A. S., Gomez, L. M., Grunow, A., & LeMahieu, P. G. (2015). *Learning to improve: How America's schools can get better at getting better*. Harvard Education Press. [verify]
+Bryk, A. S., Gomez, L. M., Grunow, A., & LeMahieu, P. G. (2015). *Learning to improve: How America's schools can get better at getting better*. Harvard Education Press.
 
 Campbell, D. T. (1979). Assessing the impact of planned social change. *Evaluation and Program Planning, 2*(1), 67–90. https://doi.org/10.1016/0149-7189(79)90048-X
 
@@ -345,15 +345,15 @@ Coburn, C. E., & Penuel, W. R. (2016). Research–practice partnerships in educa
 
 Cohen, D. K. (1990). A revolution in one classroom: The case of Mrs. Oublier. *Educational Evaluation and Policy Analysis, 12*(3), 311–329. https://doi.org/10.3102/01623737012003311
 
-Cohen, D. K., & Hill, H. C. (2000). Instructional policy and classroom performance: The mathematics reform in California. *Teachers College Record, 102*(2), 294–343. https://doi.org/10.1111/0161-4681.00057 [verify]
+Cohen, D. K., & Hill, H. C. (2000). Instructional policy and classroom performance: The mathematics reform in California. *Teachers College Record, 102*(2), 294–343. https://doi.org/10.1111/0161-4681.00057
 
-Credé, M., Tynan, M. C., & Harms, P. D. (2017). Much ado about grit: A meta-analytic synthesis of the grit literature. *Journal of Personality and Social Psychology, 113*(3), 492–511. https://doi.org/10.1037/pspp0000102 [verify]
+Credé, M., Tynan, M. C., & Harms, P. D. (2017). Much ado about grit: A meta-analytic synthesis of the grit literature. *Journal of Personality and Social Psychology, 113*(3), 492–511. https://doi.org/10.1037/pspp0000102
 
 Dee, T. S., & Jacob, B. (2011). The impact of No Child Left Behind on student achievement. *Journal of Policy Analysis and Management, 30*(3), 418–446. https://doi.org/10.1002/pam.20586
 
 Dell'Acqua, F., McFowland, E., III, Mollick, E., Lifshitz, H., Kellogg, K. C., Rajendran, S., Krayer, L., Candelon, F., & Lakhani, K. R. (2026). Navigating the jagged technological frontier: Field experimental evidence of the effects of artificial intelligence on knowledge worker productivity and quality. *Organization Science, 37*(2), 403–423. https://doi.org/10.1287/orsc.2025.21838
 
-Delors, J., et al. (1996). *Learning: The treasure within*. UNESCO. https://www.unesco.org/en/futures-education/vision [verify: report not opened]
+Delors, J., et al. (1996). *Learning: The treasure within. Report to UNESCO of the International Commission on Education for the Twenty-first Century*. UNESCO. https://www.unesco.org/en/futures-education/vision
 
 Deming, D. J., Cohodes, S., Jennings, J., & Jencks, C. (2016). School accountability, postsecondary attainment, and earnings. *Review of Economics and Statistics, 98*(5), 848–862. https://doi.org/10.1162/REST_a_00598
 
@@ -363,17 +363,15 @@ DiMaggio, P. J., & Powell, W. W. (1983). The iron cage revisited: Institutional 
 
 Duckworth, A. L., & Yeager, D. S. (2015). Measurement matters: Assessing personal qualities other than cognitive ability for educational purposes. *Educational Researcher, 44*(4), 237–251. https://doi.org/10.3102/0013189X15584327
 
-Elmore, R. F. (1996). Getting to scale with good educational practice. *Harvard Educational Review, 66*(1), 1–27. https://doi.org/10.17763/haer.66.1.g73266758j348t33 [verify]
+Elmore, R. F. (1996). Getting to scale with good educational practice. *Harvard Educational Review, 66*(1), 1–27. https://doi.org/10.17763/haer.66.1.g73266758j348t33
 
-European Commission & OECD. (2026). *Empowering learners for the age of AI: An AI literacy framework for primary and secondary education*. OECD Publishing. https://doi.org/10.1787/65cd27d4-en [verify: content]
+European Commission & OECD. (2026). *Empowering learners for the age of AI: An AI literacy framework for primary and secondary education*. OECD Publishing. https://doi.org/10.1787/65cd27d4-en
 
 Fan, Y., Tang, L., Le, H., Shen, K., Tan, S., Zhao, Y., Shen, Y., Li, X., & Gašević, D. (2025). Beware of metacognitive laziness: Effects of generative artificial intelligence on learning motivation, processes, and performance. *British Journal of Educational Technology, 56*(2), 489–530. https://doi.org/10.1111/bjet.13544
 
-Fullan, M., Quinn, J., & McEachen, J. (2018). *Deep learning: Engage the world, change the world*. Corwin. https://www.sagepub.com/books/Book255374 [verify]
+Fullan, M., Quinn, J., & McEachen, J. (2018). *Deep learning: Engage the world, change the world*. Corwin. https://www.sagepub.com/books/Book255374
 
-Garet, M. S., et al. (2016). *Focusing on mathematical knowledge: The impact of content-intensive teacher professional development* (NCEE 2016-4010). Institute of Education Sciences. https://ies.ed.gov/use-work/resource-library/report/evaluation-report/focusing-mathematical-knowledge-impact-content-intensive-teacher-professional-development [verify]
-
-Globes. (2018, May 8). [Report on the State Comptroller's audit of the "Meaningful Learning" reform]. https://www.globes.co.il/news/article.aspx?did=1001234999 [verify: primary State Comptroller report not read]
+Garet, M. S., Heppen, J. B., Walters, K., Parkinson, J., Smith, T. M., Song, M., Garrett, R., Yang, R., & Borman, G. D. (2016). *Focusing on mathematical knowledge: The impact of content-intensive teacher professional development* (NCEE 2016-4010). Institute of Education Sciences. https://ies.ed.gov/use-work/resource-library/report/evaluation-report/focusing-mathematical-knowledge-impact-content-intensive-teacher-professional-development
 
 Goodhart, C. A. E. (1984). Problems of monetary management: The U.K. experience. In *Monetary theory and practice* (pp. 91–121). Macmillan. https://link.springer.com/chapter/10.1007/978-1-349-17295-5_4 (Original work published 1975)
 
@@ -385,7 +383,7 @@ Huang, F., Blaschke, S., & Lucas, H. (2017). Beyond pilotitis: Taking digital he
 
 International Commission on the Futures of Education. (2021). *Reimagining our futures together: A new social contract for education*. UNESCO. ISBN 978-92-3-100478-0
 
-Jackson, C. K. (2018). What do test scores miss? The importance of teacher effects on non-test score outcomes. *Journal of Political Economy, 126*(5), 2072–2107. https://doi.org/10.1086/699018 [verify]
+Jackson, C. K. (2018). What do test scores miss? The importance of teacher effects on non-test score outcomes. *Journal of Political Economy, 126*(5), 2072–2107. https://doi.org/10.1086/699018
 
 Jacob, B. A. (2005). Accountability, incentives and behavior: The impact of high-stakes testing in the Chicago Public Schools. *Journal of Public Economics, 89*(5–6), 761–796. https://doi.org/10.1016/j.jpubeco.2004.08.004
 
@@ -395,11 +393,11 @@ Kennedy, M. M. (2016). How does professional development improve teaching? *Revi
 
 Kestin, G., Miller, K., Klales, A., Milbourne, T., & Ponti, G. (2025). AI tutoring outperforms in-class active learning: An RCT introducing a novel research-based design in an authentic educational setting. *Scientific Reports, 15*, 17458. https://doi.org/10.1038/s41598-025-97652-6
 
-Kingston, N., & Nash, B. (2011). Formative assessment: A meta-analysis and a call for research. *Educational Measurement: Issues and Practice, 30*(4), 28–37. https://doi.org/10.1111/j.1745-3992.2011.00220.x [verify]
+Kingston, N., & Nash, B. (2011). Formative assessment: A meta-analysis and a call for research. *Educational Measurement: Issues and Practice, 30*(4), 28–37. https://doi.org/10.1111/j.1745-3992.2011.00220.x
 
 Koretz, D. (2017). *The testing charade: Pretending to make schools better*. University of Chicago Press. https://doi.org/10.7208/chicago/9780226408859.001.0001
 
-Koretz, D., Stecher, B., Klein, S., & McCaffrey, D. (1994). The Vermont portfolio assessment program: Findings and implications. *Educational Measurement: Issues and Practice, 13*(3), 5–16. https://doi.org/10.1111/j.1745-3992.1994.tb00443.x [verify]
+Koretz, D., Stecher, B., Klein, S., & McCaffrey, D. (1994). The Vermont portfolio assessment program: Findings and implications. *Educational Measurement: Issues and Practice, 13*(3), 5–16. https://doi.org/10.1111/j.1745-3992.1994.tb00443.x [verify: reliability findings not read in the article itself]
 
 Kraft, M. A., Blazar, D., & Hogan, D. (2018). The effect of teacher coaching on instruction and achievement: A meta-analysis of the causal evidence. *Review of Educational Research, 88*(4), 547–588. https://doi.org/10.3102/0034654318759268
 
@@ -411,13 +409,13 @@ Lodge, J. M., Howard, S., Bearman, M., Dawson, P., & Associates. (2023). *Assess
 
 Long, D., & Magerko, B. (2020). What is AI literacy? Competencies and design considerations. In *Proceedings of the 2020 CHI Conference on Human Factors in Computing Systems*. ACM. https://doi.org/10.1145/3313831.3376727
 
-Lortie, D. C. (1975). *Schoolteacher: A sociological study*. University of Chicago Press. [verify]
+Lortie, D. C. (1975). *Schoolteacher: A sociological study*. University of Chicago Press. [verify: book not read]
 
 Lynch, K., Hill, H. C., Gonzalez, K. E., & Pollard, C. (2019). Strengthening the research base that informs STEM instructional improvement efforts: A meta-analysis. *Educational Evaluation and Policy Analysis, 41*(3), 260–293. https://doi.org/10.3102/0162373719849044
 
 McTighe, J., & Wiggins, G. (2012). *Understanding by design framework* [White paper]. ASCD. https://ascd.org/ASCD/pdf/siteASCD/publications/UbD_WhitePaper0312.pdf
 
-Mehta, J., & Fine, S. (2019). *In search of deeper learning: The quest to remake the American high school*. Harvard University Press. https://doi.org/10.4159/9780674239951 See also https://www.gse.harvard.edu/ideas/ed-magazine/17/01/why-periphery-often-more-powerful-core [verify: book not read]
+Mehta, J., & Fine, S. (2019). *In search of deeper learning: The quest to remake the American high school*. Harvard University Press. https://doi.org/10.4159/9780674239951 See also https://www.gse.harvard.edu/ideas/ed-magazine/17/01/why-periphery-often-more-powerful-core
 
 Messick, S. (1995). Validity of psychological assessment: Validation of inferences from persons' responses and performances as scientific inquiry into score meaning. *American Psychologist, 50*(9), 741–749. https://doi.org/10.1037/0003-066X.50.9.741
 
@@ -425,7 +423,7 @@ Meyer, J. W., & Rowan, B. (1977). Institutionalized organizations: Formal struct
 
 Miao, F., Shiohira, K., & Lao, N. (2024). *AI competency framework for students*. UNESCO. https://doi.org/10.54675/JKJB9835
 
-Ministry of Education [Israel], Experiments and Initiatives Unit. (2012). *[Controlled-choice guide for school leadership]* [in Hebrew]. https://meyda.education.gov.il/files/Nisuyim/Hoveret%20Tadrich%20Minhelet%202012.pdf [verify: title, partially read]
+Ministry of Education [Israel], Experiments and Initiatives Unit. (2012). *תדריך מנהלת: אזורי בחירה מבוקרת* [Administration guide: Controlled-choice areas]. https://meyda.education.gov.il/files/Nisuyim/Hoveret%20Tadrich%20Minhelet%202012.pdf
 
 Ministry of Education [Israel]. (2021). *דמות הבוגרת והבוגר: המדיניות הפדגוגית הלאומית* [The graduate profile: National pedagogical policy]. https://meyda.education.gov.il/files/Planning/boger.pdf
 
@@ -439,15 +437,19 @@ Penuel, W. R., Fishman, B. J., Cheng, B. H., & Sabelli, N. (2011). Organizing re
 
 Priestley, M., Biesta, G., & Robinson, S. (2015). *Teacher agency: An ecological approach*. Bloomsbury Academic. https://doi.org/10.5040/9781474219426
 
-RAMA [National Authority for Measurement and Evaluation in Education]. (2016). *הערכת התכנית המערכתית "למידה משמעותית"* [Evaluation of the system-wide "Meaningful Learning" programme: Perceptions of students, teachers and principals, 2013/14–2014/15]. Ministry of Education. https://meyda.education.gov.il/files/Rama/Lemida_Mashmautit_Report_fm.pdf [verify: partially read]
+RAMA [National Authority for Measurement and Evaluation in Education]. (2016). *הערכת התכנית המערכתית "למידה משמעותית"* [Evaluation of the system-wide "Meaningful Learning" programme: Perceptions of students, teachers and principals, 2013/14–2014/15]. Ministry of Education. https://meyda.education.gov.il/files/Rama/Lemida_Mashmautit_Report_fm.pdf
 
 Risko, E. F., & Gilbert, S. J. (2016). Cognitive offloading. *Trends in Cognitive Sciences, 20*(9), 676–688. https://doi.org/10.1016/j.tics.2016.07.002
 
+Rosenfeld, J., Ellenbogen-Frankovitz, S., Rousso, L., Elek, F., & Weinstein, G. (2011). *See and do, see and renew: How to disseminate and implement educational experiments and initiatives in Israel's education system: The contribution of the retrospective method of learning from success* (Report M-68-11) [in Hebrew, English summary]. Myers-JDC-Brookdale Institute. https://brookdale.jdc.org.il/en/publication/see-see-renew-disseminate-implement-educational-experiments-initiatives-israels-education-system-contribution-retrospective-method-learning-success/
+
 Salmon, A. (2026). *חינוך STEM בעידן הבינה המלאכותית: הנה מה שאפשר לעשות כבר היום, אם רק נרצה* [STEM education in the age of artificial intelligence: Here is what we can already do today, if only we want to] [Unpublished manuscript, version of 11 December 2026].
 
-Sims, S., & Fletcher-Wood, H. (2021). Identifying the characteristics of effective teacher professional development: A critical review. *School Effectiveness and School Improvement, 32*(1), 47–63. https://doi.org/10.1080/09243453.2020.1772841 [verify]
+Sims, S., & Fletcher-Wood, H. (2021). Identifying the characteristics of effective teacher professional development: A critical review. *School Effectiveness and School Improvement, 32*(1), 47–63. https://doi.org/10.1080/09243453.2020.1772841
 
 Spillane, J. P., Reiser, B. J., & Reimer, T. (2002). Policy implementation and cognition: Reframing and refocusing implementation research. *Review of Educational Research, 72*(3), 387–431. https://doi.org/10.3102/00346543072003387
+
+State Comptroller of Israel. (2018). קידום למידה משמעותית בבתי הספר [Promoting meaningful learning in schools]. In *דוח שנתי 68ג* [Annual report 68C] (pp. 753–797). https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2018-68c-210-schools.pdf
 
 Stanford, L. (2023, December 11). More states are creating a "portrait of a graduate." Here's why. *Education Week*. https://www.edweek.org/policy-politics/more-states-are-creating-a-portrait-of-a-graduate-heres-why/2023/12
 
@@ -455,8 +457,8 @@ Strathern, M. (1997). "Improving ratings": Audit in the British university syste
 
 Touretzky, D., Gardner-McCune, C., Martin, F., & Seehorn, D. (2019). Envisioning AI for K-12: What should every child know about AI? *Proceedings of the AAAI Conference on Artificial Intelligence, 33*(1), 9795–9799. https://doi.org/10.1609/aaai.v33i01.33019795
 
-Tyack, D., & Cuban, L. (1995). *Tinkering toward utopia: A century of public school reform*. Harvard University Press. [verify]
+Tyack, D., & Cuban, L. (1995). *Tinkering toward utopia: A century of public school reform*. Harvard University Press. [verify: book not read]
 
 West, M. R., Kraft, M. A., Finn, A. S., Martin, R. E., Duckworth, A. L., Gabrieli, C. F. O., & Gabrieli, J. D. E. (2016). Promise and paradox: Measuring students' non-cognitive skills and the impact of schooling. *Educational Evaluation and Policy Analysis, 38*(1), 148–170. https://doi.org/10.3102/0162373715597298
 
-Wiggins, G. (1990). The case for authentic assessment. *Practical Assessment, Research, and Evaluation, 2*(2). https://openpublishing.library.umass.edu/pare/article/id/1292 [verify]
+Wiggins, G. (1990). The case for authentic assessment. *Practical Assessment, Research, and Evaluation, 2*(2). https://openpublishing.library.umass.edu/pare/article/id/1292 (also ERIC Digest ED328611: https://files.eric.ed.gov/fulltext/ED328611.pdf)
